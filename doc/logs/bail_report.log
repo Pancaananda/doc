@@ -1,0 +1,1994 @@
+[2026-01-02 15:41:15] Bail Report POST received
+[2026-01-02 15:41:15] POST data: Array
+(
+    [csrf_token] => 2173ea8bd951bcdfdf4bfbd284ec7ca7f1038ba0c692b961947f118a430a4f36
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-01T23:41
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/ZqAgvKA3DMcm.png
+    [notes] => This individual came directly to the bolingbroke to have the ankle monitor installed.
+
+This individual was cooperative. A body check was done and confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-02 15:41:15] Bail report saved successfully
+[2026-01-02 15:41:15] Redirecting to /doc/forms/bail_report
+[2026-01-02 15:45:27] Bail Report POST received
+[2026-01-02 15:45:27] POST data: Array
+(
+    [csrf_token] => 2173ea8bd951bcdfdf4bfbd284ec7ca7f1038ba0c692b961947f118a430a4f36
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-01T23:41
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/ZqAgvKA3DMcm.png
+    [notes] => This individual came directly to Bolingbroke to have the ankle monitor installed.
+
+This individual was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-02 15:45:27] Bail report saved successfully
+[2026-01-02 15:45:27] Redirecting to /doc/forms/bail_report
+[2026-01-02 15:52:27] Bail Report POST received
+[2026-01-02 15:52:27] POST data: Array
+(
+    [csrf_token] => 2173ea8bd951bcdfdf4bfbd284ec7ca7f1038ba0c692b961947f118a430a4f36
+    [person_name] => Seno Parulian
+    [check_datetime] => 2026-01-01T23:06
+    [photo_url] => https://imgur.com/a/17XMHfB
+    [notes] => Location :
+This individual was found around the Allstar's hood
+
+Explanation :
+This individual was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-02 15:52:27] Bail report saved successfully
+[2026-01-02 15:52:27] Redirecting to /doc/forms/bail_report
+[2026-01-02 15:53:27] Bail Report POST received
+[2026-01-02 15:53:27] POST data: Array
+(
+    [csrf_token] => 2173ea8bd951bcdfdf4bfbd284ec7ca7f1038ba0c692b961947f118a430a4f36
+    [person_name] => Seno Parulian
+    [check_datetime] => 2026-01-01T23:06
+    [photo_url] => https://imgur.com/a/17XMHfB
+    [notes] => Location :
+This individual was found around the Allstar's hood
+
+Explanation :
+This individual was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-02 15:53:27] Bail report saved successfully
+[2026-01-02 15:53:27] Redirecting to /doc/forms/bail_report
+[2026-01-02 15:53:43] Bail Report POST received
+[2026-01-02 15:53:43] POST data: Array
+(
+    [csrf_token] => 2173ea8bd951bcdfdf4bfbd284ec7ca7f1038ba0c692b961947f118a430a4f36
+    [person_name] => Seno Parulian
+    [check_datetime] => 2026-01-01T23:06
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/spqk4nD9Bng8.png
+    [notes] => Location :
+This individual was found around the Allstar's hood
+
+Explanation :
+This individual was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-02 15:53:43] Bail report saved successfully
+[2026-01-02 15:53:43] Redirecting to /doc/forms/bail_report
+[2026-01-02 15:56:33] Bail Report POST received
+[2026-01-02 15:56:33] POST data: Array
+(
+    [csrf_token] => 2173ea8bd951bcdfdf4bfbd284ec7ca7f1038ba0c692b961947f118a430a4f36
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-01T23:41
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/ZqAgvKA3DMcm.png
+    [notes] => Location :
+This individual came directly to Bolingbroke to have the ankle monitor installed.
+
+Explanation :
+This individual was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+
+)
+
+[2026-01-02 15:56:33] Bail report saved successfully
+[2026-01-02 15:56:33] Redirecting to /doc/forms/bail_report
+[2026-01-02 20:04:16] Bail Report POST received
+[2026-01-02 20:04:16] POST data: Array
+(
+    [csrf_token] => e9f821c6e8f1168e6199a0c0c610f328e6555b722d0ace220ef8896cbfd49e05
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-02T22:54
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PituRQdof6Fg.png
+    [notes] => 
+)
+
+[2026-01-02 20:04:16] Bail report saved successfully
+[2026-01-02 20:04:16] Redirecting to /doc/forms/bail_report
+[2026-01-02 20:04:24] Bail Report POST received
+[2026-01-02 20:04:24] POST data: Array
+(
+    [csrf_token] => e9f821c6e8f1168e6199a0c0c610f328e6555b722d0ace220ef8896cbfd49e05
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-02T22:54
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PituRQdof6Fg.png
+    [notes] => 
+)
+
+[2026-01-02 20:04:24] Bail report saved successfully
+[2026-01-02 20:04:24] Redirecting to /doc/forms/bail_report
+[2026-01-02 20:04:52] Bail Report POST received
+[2026-01-02 20:04:52] POST data: Array
+(
+    [csrf_token] => e9f821c6e8f1168e6199a0c0c610f328e6555b722d0ace220ef8896cbfd49e05
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-02T22:54
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PituRQdof6Fg.png
+    [notes] => The individual does not possess any other prohibited or illegal goods also cooperative with Officers
+)
+
+[2026-01-02 20:04:52] Bail report saved successfully
+[2026-01-02 20:04:52] Redirecting to /doc/forms/bail_report
+[2026-01-02 20:05:12] Bail Report POST received
+[2026-01-02 20:05:12] POST data: Array
+(
+    [csrf_token] => e9f821c6e8f1168e6199a0c0c610f328e6555b722d0ace220ef8896cbfd49e05
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-01T22:54
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PituRQdof6Fg.png
+    [notes] => 
+)
+
+[2026-01-02 20:05:12] Bail report saved successfully
+[2026-01-02 20:05:12] Redirecting to /doc/forms/bail_report
+[2026-01-02 20:05:25] Bail Report POST received
+[2026-01-02 20:05:25] POST data: Array
+(
+    [csrf_token] => e9f821c6e8f1168e6199a0c0c610f328e6555b722d0ace220ef8896cbfd49e05
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-01T22:54
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PituRQdof6Fg.png
+    [notes] => The individual does not possess any other prohibited or illegal goods also cooperative with Officers
+)
+
+[2026-01-02 20:05:25] Bail report saved successfully
+[2026-01-02 20:05:25] Redirecting to /doc/forms/bail_report
+[2026-01-02 20:08:12] Bail Report POST received
+[2026-01-02 20:08:12] POST data: Array
+(
+    [csrf_token] => e9f821c6e8f1168e6199a0c0c610f328e6555b722d0ace220ef8896cbfd49e05
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-01T22:54
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PituRQdof6Fg.png
+    [notes] => Location :
+The person sent the location at 128 Coordinate, then we directly came to check it on but also looking for activity that person was doing.
+
+Explanation :
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-02 20:08:12] Bail report saved successfully
+[2026-01-02 20:08:12] Redirecting to /doc/forms/bail_report
+[2026-01-02 20:08:17] Bail Report POST received
+[2026-01-02 20:08:17] POST data: Array
+(
+    [csrf_token] => e9f821c6e8f1168e6199a0c0c610f328e6555b722d0ace220ef8896cbfd49e05
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-01T22:54
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PituRQdof6Fg.png
+    [notes] => Location :
+The person sent the location at 128 Coordinate, then we directly came to check it on but also looking for activity that person was doing.
+
+Explanation :
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-02 20:08:17] Bail report saved successfully
+[2026-01-02 20:08:17] Redirecting to /doc/forms/bail_report
+[2026-01-02 20:08:20] Bail Report POST received
+[2026-01-02 20:08:20] POST data: Array
+(
+    [csrf_token] => e9f821c6e8f1168e6199a0c0c610f328e6555b722d0ace220ef8896cbfd49e05
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-01T22:54
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PituRQdof6Fg.png
+    [notes] => Location :
+The person sent the location at 128 Coordinate, then we directly came to check it on but also looking for activity that person was doing.
+
+Explanation :
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-02 20:08:20] Bail report saved successfully
+[2026-01-02 20:08:20] Redirecting to /doc/forms/bail_report
+[2026-01-02 21:43:44] Bail Report POST received
+[2026-01-02 21:43:44] POST data: Array
+(
+    [csrf_token] => 93e9fa88600408d59c2be660ded988563e6008175bf2bc86a45a68ffb9d35846
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-02T21:39
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/c1xn5RGZXU0J.png
+    [notes] => Location :
+The person sent the location at 448 Coordinate in front of AllSTARS'S Hood, then we directly came to check it on and all good.
+
+Explanation :
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-02 21:43:44] Bail report saved successfully
+[2026-01-02 21:43:44] Redirecting to /doc/forms/bail_report
+[2026-01-02 22:42:53] Bail Report POST received
+[2026-01-02 22:42:53] POST data: Array
+(
+    [csrf_token] => 9d39c89220c7493395223a45f271740db48490f294bf305909833236248a2492
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-01T22:54
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PituRQdof6Fg.png
+    [notes] => Location :
+The person sent the location at 128 Coordinate, then we directly came to check it on but also looking for activity that person was doing.
+
+Explanation :
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+
+Officers Involved :
+Genos Bobihoe, Sam Vodka
+)
+
+[2026-01-02 22:42:53] Bail report saved successfully
+[2026-01-02 22:42:53] Redirecting to /doc/forms/bail_report
+[2026-01-02 22:43:01] Bail Report POST received
+[2026-01-02 22:43:01] POST data: Array
+(
+    [csrf_token] => 9d39c89220c7493395223a45f271740db48490f294bf305909833236248a2492
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-01T22:54
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PituRQdof6Fg.png
+    [notes] => Location :
+The person sent the location at 128 Coordinate, then we directly came to check it on but also looking for activity that person was doing.
+
+Explanation :
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+
+
+Officers Involved :
+Genos Bobihoe, Sam Vodka
+)
+
+[2026-01-02 22:43:01] Bail report saved successfully
+[2026-01-02 22:43:01] Redirecting to /doc/forms/bail_report
+[2026-01-02 22:43:25] Bail Report POST received
+[2026-01-02 22:43:25] POST data: Array
+(
+    [csrf_token] => 9d39c89220c7493395223a45f271740db48490f294bf305909833236248a2492
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-02T21:39
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/c1xn5RGZXU0J.png
+    [notes] => Location :
+The person sent the location at 448 Coordinate in front of AllSTARS'S Hood, then we directly came to check it on and all good.
+
+Explanation :
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+
+
+Officers Involved :
+Ray Citato, Genos Bobihoe
+)
+
+[2026-01-02 22:43:25] Bail report saved successfully
+[2026-01-02 22:43:25] Redirecting to /doc/forms/bail_report
+[2026-01-03 00:39:57] Bail Report POST received
+[2026-01-03 00:39:57] POST data: Array
+(
+    [csrf_token] => 3e15d120383ba8e89f2369ebc8bed9c6b7a6de5d3f9a35668452a6e9093c4eb5
+    [person_name] => Seno Parulian
+    [check_datetime] => 2026-01-03T00:21
+    [photo_url] => https://media.discordapp.net/attachments/1455285113871929354/1456698907156549652/Screenshot_54.png?ex=69595013&is=6957fe93&hm=3b4598167477a04e141f5bdadd44d00824c76984ec89de54718d248f90bff517&=&format=webp&quality=lossless
+    [notes] => Location :
+
+The person sent the location at RSH Shandy Shore, then we directly came to check it on and all good.
+
+
+
+Explanation :
+
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+
+
+
+
+
+Officers Involved :
+
+Ray Citato, Genos Bobihoe
+)
+
+[2026-01-03 00:39:57] Bail report saved successfully
+[2026-01-03 00:39:57] Redirecting to /doc/forms/bail_report
+[2026-01-03 00:40:55] Bail Report POST received
+[2026-01-03 00:40:55] POST data: Array
+(
+    [csrf_token] => 3e15d120383ba8e89f2369ebc8bed9c6b7a6de5d3f9a35668452a6e9093c4eb5
+    [person_name] => Seno Parulian
+    [check_datetime] => 2026-01-03T00:21
+    [photo_url] => https://media.discordapp.net/attachments/1455285113871929354/1456698907156549652/Screenshot_54.png?ex=69595013&is=6957fe93&hm=3b4598167477a04e141f5bdadd44d00824c76984ec89de54718d248f90bff517&=&format=webp&quality=lossless
+    [notes] => Location :
+
+The person sent the location at RSH Shandy Shore, then we directly came to check it on and all good.
+
+
+
+Explanation :
+
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+
+
+
+
+
+Officers Involved :
+
+Ryeo Sunna Ravenscroft, Yuta Akari, Ray Citato
+)
+
+[2026-01-03 00:40:55] Bail report saved successfully
+[2026-01-03 00:40:55] Redirecting to /doc/forms/bail_report
+[2026-01-03 00:46:56] Bail Report POST received
+[2026-01-03 00:46:56] POST data: Array
+(
+    [csrf_token] => 0a4eb9fe442d5e8d327f6cd6ae8b248622ce0f14d155943b70e163de75b2eae5
+    [person_name] => John Maroon
+    [check_datetime] => 2026-01-03T00:34
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/z1bXipCo9C7U.png
+    [notes] => Location :
+This person came directly to Bolingbroke to have the ankle monitor installed.
+
+Explanation :
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-03 00:46:56] Bail report saved successfully
+[2026-01-03 00:46:56] Redirecting to /doc/forms/bail_report
+[2026-01-03 00:49:41] Bail Report POST received
+[2026-01-03 00:49:41] POST data: Array
+(
+    [csrf_token] => 0a4eb9fe442d5e8d327f6cd6ae8b248622ce0f14d155943b70e163de75b2eae5
+    [person_name] => Andrew Bahvana
+    [check_datetime] => 2026-01-03T00:31
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/R0u8HUknMcxA.png
+    [notes] => Location :
+This person came directly to Bolingbroke to have the ankle monitor installed.
+
+Explanation :
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-03 00:49:41] Bail report saved successfully
+[2026-01-03 00:49:41] Redirecting to /doc/forms/bail_report
+[2026-01-03 08:39:31] Bail Report POST received
+[2026-01-03 08:39:31] POST data: Array
+(
+    [csrf_token] => d768043ebcdc4fe13b244e43dcfcad0be5743f35ac9d069d1e958cf747118f58
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2025-12-31T00:00
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/9OCh2U0v35PU.png
+    [notes] => LSSD made a request for DOC officers to put ankle monitor on this individual at Alta PD. Marry Jane  from the Department of Justice is currently coordinating with the Public Prosecutor and the Public Defendant regarding this individual.
+)
+
+[2026-01-03 08:39:31] Bail report saved successfully
+[2026-01-03 08:39:31] Redirecting to /doc/forms/bail_report
+[2026-01-03 08:42:40] Bail Report POST received
+[2026-01-03 08:42:40] POST data: Array
+(
+    [csrf_token] => d768043ebcdc4fe13b244e43dcfcad0be5743f35ac9d069d1e958cf747118f58
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2025-12-31T00:00
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/mZ5OaSiB2olj.png
+    [notes] => LSSD made a request for DOC officers to put ankle monitor on this individual at Alta PD. Marry Jane  from the Department of Justice is currently coordinating with the Public Prosecutor and the Public Defendant regarding this individual.
+Officers Involved : Sapri Dalzu
+)
+
+[2026-01-03 08:42:40] Bail report saved successfully
+[2026-01-03 08:42:40] Redirecting to /doc/forms/bail_report
+[2026-01-03 11:46:18] Bail Report POST received
+[2026-01-03 11:46:18] POST data: Array
+(
+    [csrf_token] => b84376deadf9f14d4c626cddaf6165f177f1f5e38b1672ba983558c693893df4
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-03T11:44
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/vGWxFysSRMaQ.png
+    [notes] => Location :
+This person came directly to Bolingbroke to have the ankle monitor installed.
+
+Explanation :
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-03 11:46:18] Bail report saved successfully
+[2026-01-03 11:46:18] Redirecting to /doc/forms/bail_report
+[2026-01-03 11:47:38] Bail Report POST received
+[2026-01-03 11:47:38] POST data: Array
+(
+    [csrf_token] => b84376deadf9f14d4c626cddaf6165f177f1f5e38b1672ba983558c693893df4
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-03T11:44
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/vGWxFysSRMaQ.png, https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/u4djBJrhii15.png
+    [notes] => Location :
+This person came directly to Bolingbroke to have the ankle monitor installed.
+
+Explanation :
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-03 11:47:38] Bail report saved successfully
+[2026-01-03 11:47:38] Redirecting to /doc/forms/bail_report
+[2026-01-03 11:47:51] Bail Report POST received
+[2026-01-03 11:47:51] POST data: Array
+(
+    [csrf_token] => b84376deadf9f14d4c626cddaf6165f177f1f5e38b1672ba983558c693893df4
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-03T11:44
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/vGWxFysSRMaQ.png
+    [notes] => Location :
+This person came directly to Bolingbroke to have the ankle monitor installed.
+
+Explanation :
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-03 11:47:51] Bail report saved successfully
+[2026-01-03 11:47:51] Redirecting to /doc/forms/bail_report
+[2026-01-03 18:14:30] Bail Report POST received
+[2026-01-03 18:14:30] POST data: Array
+(
+    [csrf_token] => 23327051577e366c81590a753de58c95bec811c90b46feb0d1c6f2337d5f375c
+    [person_name] => Benedictus Simangungsong
+    [check_datetime] => 2026-01-03T16:01
+    [photo_url] => URL: https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/M8S2HvgD8a97.png
+    [notes] => Location :
+
+We came to his location at 3029 to have an ankle monitoring device fitted.
+
+
+
+Explanation :
+
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-03 18:14:30] Bail report saved successfully
+[2026-01-03 18:14:30] Redirecting to /doc/forms/bail_report
+[2026-01-03 18:15:41] Bail Report POST received
+[2026-01-03 18:15:41] POST data: Array
+(
+    [csrf_token] => e5bab11e24a98197582d56aa0963a242dcb38613f5836b650b8cebffe746167c
+    [person_name] => Benedictus Simangungsong
+    [check_datetime] => 2026-01-03T16:01
+    [photo_url] =>  https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/5KiOMgh2du8n.png
+    [notes] => Location :
+
+We came to his location at 3029 to have an ankle monitoring device fitted.
+
+
+
+Explanation :
+
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-03 18:15:41] Bail report saved successfully
+[2026-01-03 18:15:41] Redirecting to /doc/forms/bail_report
+[2026-01-03 22:27:50] Bail Report POST received
+[2026-01-03 22:27:50] POST data: Array
+(
+    [csrf_token] => 891ed33bbd33c1fbceef9b7d05e31290e9e89879e785be362c711d147ea4a046
+    [person_name] => Kris Edwardo
+    [check_datetime] => 2026-01-03T21:46
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/ennUJthJ6Vof.png
+    [notes] => Location :
+The person had been came to Boiling Broke, then we directly came to check it on and all good.
+
+Explanation :
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+
+Officers Involved :
+Ray Citato, Genos Bobihoe, Pache Bento
+)
+
+[2026-01-03 22:27:50] Bail report saved successfully
+[2026-01-03 22:27:50] Redirecting to /doc/forms/bail_report
+[2026-01-03 22:34:29] Bail Report POST received
+[2026-01-03 22:34:29] POST data: Array
+(
+    [csrf_token] => 891ed33bbd33c1fbceef9b7d05e31290e9e89879e785be362c711d147ea4a046
+    [person_name] => Soso Lucien
+    [check_datetime] => 2026-01-03T21:51
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/VosPi4ZtmKc1.png
+    [notes] => Location :
+The person had been location at coordinate 128, then we directly came to check it on and all good.
+
+Explanation :
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+
+Officers Involved :
+Ray Citato, Genos Bobihoe, Pache Bento
+)
+
+[2026-01-03 22:34:29] Bail report saved successfully
+[2026-01-03 22:34:29] Redirecting to /doc/forms/bail_report
+[2026-01-04 02:31:07] Bail Report POST received
+[2026-01-04 02:31:07] POST data: Array
+(
+    [csrf_token] => 64b1f6c260f889ff209f1d216120721b1673e275ead2e083785f01eb3745e7ac
+    [person_name] => Marlan Koje 4035
+    [check_datetime] => 2026-01-04T02:10
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/OM5QMn2TEpT9.png
+    [notes] => Location :
+
+The person had been came to Boiling Broke, then we directly came to check it on and all good.
+
+
+
+Explanation :
+
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+
+
+
+Officers Involved :
+
+Ray Citato
+)
+
+[2026-01-04 02:31:07] Bail report saved successfully
+[2026-01-04 02:31:07] Redirecting to /doc/forms/bail_report
+[2026-01-04 02:32:52] Bail Report POST received
+[2026-01-04 02:32:52] POST data: Array
+(
+    [csrf_token] => 64b1f6c260f889ff209f1d216120721b1673e275ead2e083785f01eb3745e7ac
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-04T02:10
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/OM5QMn2TEpT9.png
+    [notes] => Location :
+
+The person had been came to Boiling Broke, then we directly came to check it on and all good.
+
+
+
+Explanation :
+
+The Person does not possess any other prohibited or illegal goods also cooperative with Officers. The ankle monitor was installed safely and without any problems.
+
+
+
+Officers Involved :
+
+Ray Citato
+)
+
+[2026-01-04 02:32:52] Bail report saved successfully
+[2026-01-04 02:32:52] Redirecting to /doc/forms/bail_report
+[2026-01-07 03:27:35] Bail Report POST received
+[2026-01-07 03:27:35] POST data: Array
+(
+    [csrf_token] => fd8ff4457c324ff3cc0260ee81c512a761b463c399316bc3c9ccdad95173349c
+    [person_name] => Bima Pratama
+    [check_datetime] => 2026-01-07T02:50
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/nfIyIuRpMNtT.png
+    [notes] => LSSD made a request for DOC officers to put ankle monitor on this individual at Alta PD.
+Officers Involved : Sapri Dalzu, Xion Noix, Nuyoraa Everlyn, El Capitao, Serena Airella
+)
+
+[2026-01-07 03:27:35] Bail report saved successfully
+[2026-01-07 03:27:35] Redirecting to /doc/forms/bail_report
+[2026-01-07 03:35:30] Bail Report POST received
+[2026-01-07 03:35:30] POST data: Array
+(
+    [csrf_token] => fd8ff4457c324ff3cc0260ee81c512a761b463c399316bc3c9ccdad95173349c
+    [person_name] => Andrew Standford
+    [check_datetime] => 2026-01-07T02:55
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/QbWS3t8OFPZD.png
+    [notes] => LSSD made a request for DOC officers to put ankle monitor on this individual at Alta PD.
+
+
+Officers Involved : Sapri Dalzu, Xion Noix, Nuyoraa Everlyn, El Capitao, Serena Airella
+)
+
+[2026-01-07 03:35:30] Bail report saved successfully
+[2026-01-07 03:35:30] Redirecting to /doc/forms/bail_report
+[2026-01-07 03:37:32] Bail Report POST received
+[2026-01-07 03:37:32] POST data: Array
+(
+    [csrf_token] => fd8ff4457c324ff3cc0260ee81c512a761b463c399316bc3c9ccdad95173349c
+    [person_name] => Sen Obtikon
+    [check_datetime] => 2026-01-07T03:00
+    [photo_url] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/VR0vf46Atqn9.png
+    [notes] => LSSD made a request for DOC officers to put ankle monitor on this individual at Alta PD.
+
+
+Officers Involved : Sapri Dalzu, Xion Noix, Nuyoraa Everlyn, El Capitao, Serena Airella
+)
+
+[2026-01-07 03:37:32] Bail report saved successfully
+[2026-01-07 03:37:32] Redirecting to /doc/forms/bail_report
+[2026-01-10 14:17:24] Bail Report POST received
+[2026-01-10 14:17:24] POST data: Array
+(
+    [csrf_token] => cd5338eba473f6c83fbe1c5d943fd03c8dc04e8f05e2a5e60eb52d964963a7e3
+    [person_name] => geoffey appleyard
+    [check_datetime] => 2026-10-01T14:17
+    [photo_evidence] =>  https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/f8ZSmeJxcG5B.png
+
+    [notes] => Location :
+
+This person came directly to Bolingbroke to have the ankle monitor installed.
+
+
+
+Explanation :
+
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-10 14:17:24] Bail report saved successfully
+[2026-01-10 14:17:24] Redirecting to /doc/forms/bail_report
+[2026-01-10 14:31:49] Bail Report POST received
+[2026-01-10 14:31:49] POST data: Array
+(
+    [csrf_token] => 7b800a6f556afb54c94039631e43a15ea6f290a8b2c7920ea2e7e9ffedd6f2a8
+    [person_name] => geoffey appleyard
+    [check_datetime] => 2026-10-01T14:17
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/OXZ94PGu9mQB.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/PdYChlK2a4pD.png
+    [notes] => Location :
+
+This person came directly to Bolingbroke to have the ankle monitor installed.
+
+
+
+Explanation :
+
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-10 14:31:49] Bail report saved successfully
+[2026-01-10 14:31:49] Redirecting to /doc/forms/bail_report
+[2026-01-10 16:14:37] Bail Report POST received
+[2026-01-10 16:14:37] POST data: Array
+(
+    [csrf_token] => 5fd15de6c16a7cccad93f4e6a9336bd998bce60f8c89ffd3a3cde95dbcda1c45
+    [person_name] => Ultra Man
+    [check_datetime] => 2026-01-10T15:00
+    [photo_evidence] => https://media.discordapp.net/attachments/1458408787152211990/1459460409902760028/Screenshot_79.png?ex=69635bed&is=69620a6d&hm=54b5014061c115b61995cf987edb66ffc37a62148d7a71fc7c09c2a974e7156a&=&format=webp&quality=lossless&width=928&height=523, https://media.discordapp.net/attachments/1458408787152211990/1459460410393755836/Screenshot_80.png?ex=69635bed&is=69620a6d&hm=eef11c6a2758931f5faf191ab69ef0c3f3fd4cc8698ab37e846da2437bcacb7b&=&format=webp&quality=lossless&width=928&height=522
+    [notes] => Location :
+
+
+
+The person sent the location at 625, then we directly came to check it on and all good.
+
+
+
+
+
+
+
+Explanation :
+
+
+
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-10 16:14:37] Bail report saved successfully
+[2026-01-10 16:14:37] Redirecting to /doc/forms/bail_report
+[2026-01-10 16:17:10] Bail Report POST received
+[2026-01-10 16:17:10] POST data: Array
+(
+    [csrf_token] => 5fd15de6c16a7cccad93f4e6a9336bd998bce60f8c89ffd3a3cde95dbcda1c45
+    [person_name] => Andrew Standford
+    [check_datetime] => 2026-01-10T15:30
+    [photo_evidence] => https://media.discordapp.net/attachments/1458854108189429871/1459468781922553899/Screenshot_81.png?ex=696363b9&is=69621239&hm=1bc3341a4cd9de730c8dfb6b61da2f0e984f08eadcebbcdd50a409ecc5fed5da&=&format=webp&quality=lossless&width=1032&height=581
+    [notes] => Location :
+
+
+
+
+
+
+
+The person sent the location at 4021, then we directly came to check it on and all good.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Explanation :
+
+
+
+
+
+
+
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-10 16:17:10] Bail report saved successfully
+[2026-01-10 16:17:10] Redirecting to /doc/forms/bail_report
+[2026-01-10 16:19:45] Bail Report POST received
+[2026-01-10 16:19:45] POST data: Array
+(
+    [csrf_token] => 5fd15de6c16a7cccad93f4e6a9336bd998bce60f8c89ffd3a3cde95dbcda1c45
+    [person_name] => Santo Susanto
+    [check_datetime] => 2026-01-10T15:45
+    [photo_evidence] => https://media.discordapp.net/attachments/1458820336308064351/1459469074533711999/Screenshot_82.png?ex=696363fe&is=6962127e&hm=2c92e8263bbe4779dcfe6a89b10e5c5bd74e77fa711fa213443f96d2fa3815f7&=&format=webp&quality=lossless&width=1032&height=580
+    [notes] => Location :
+
+
+
+
+
+
+
+The person sent the location at 601, then we directly came to check it on and all good.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Explanation :
+
+
+
+
+
+
+
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-10 16:19:45] Bail report saved successfully
+[2026-01-10 16:19:45] Redirecting to /doc/forms/bail_report
+[2026-01-10 16:21:49] Bail Report POST received
+[2026-01-10 16:21:49] POST data: Array
+(
+    [csrf_token] => 5fd15de6c16a7cccad93f4e6a9336bd998bce60f8c89ffd3a3cde95dbcda1c45
+    [person_name] => Prince Liebert
+    [check_datetime] => 2026-01-10T15:56
+    [photo_evidence] => https://media.discordapp.net/attachments/1458831560143933551/1459470935068508378/Screenshot_83.png?ex=696365ba&is=6962143a&hm=db17aa7883962a534690afaee5a76a1e2e7a7cbf3f8f3f0ce6c0dcb0a6ec3169&=&format=webp&quality=lossless&width=928&height=522, https://media.discordapp.net/attachments/1458831560143933551/1459470935672356897/Screenshot_84.png?ex=696365ba&is=6962143a&hm=f34d1bee1b1c5241a730822e255e22048b359bf180442849e3471b9051ba2625&=&format=webp&quality=lossless&width=928&height=522
+    [notes] => Location :
+
+
+
+
+
+
+
+The person sent the location at 174, then we directly came to check it on and all good.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Explanation :
+
+
+
+
+
+
+
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-10 16:21:49] Bail report saved successfully
+[2026-01-10 16:21:49] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:19:11] Bail Report POST received
+[2026-01-10 19:19:11] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Andrew Bahvana
+    [check_datetime] => 2026-01-03T11:27
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1456592852040548464/1456866626484830380/image.png?ex=696326c7&is=6961d547&hm=095a554868f9fc49c8647a36f7359f41c5e8ce134c111744584b5c96b100fdc6&,https://media.discordapp.net/attachments/1456592852040548464/1456866627185545291/image.png?ex=696326c7&is=6961d547&hm=949dc8a2f50748ca1f1533b50185dda657ce5d44e36453edf268ded305affa0a&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This person was very cooperative and came to Bolingbroke Penitentiary directly to be checked by BEA officers
+)
+
+[2026-01-10 19:19:11] Bail report saved successfully
+[2026-01-10 19:19:11] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:22:21] Bail Report POST received
+[2026-01-10 19:22:21] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Seno Parulian
+    [check_datetime] => 2026-01-02T16:07
+    [photo_evidence] => https://media.discordapp.net/attachments/1455285113871929354/1456574505668448338/image.png?ex=69636837&is=696216b7&hm=64b6b5e541d2461f8a20bc7d4926d1b781043ecdd04ea3ed1ca16f524d581b07&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455285113871929354/1456574506452779152/image.png?ex=69636838&is=696216b8&hm=fef5d70c3a45826164ac519ae42cb2e2bcb9c81c6fe457cab73668aae8187568&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was found around Carnaval area and did not engange in any illegal activities nor carrying illegal items
+)
+
+[2026-01-10 19:22:21] Bail report saved successfully
+[2026-01-10 19:22:21] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:23:49] Bail Report POST received
+[2026-01-10 19:23:49] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Seno Parulian
+    [check_datetime] => 2026-01-04T15:22
+    [photo_evidence] => https://media.discordapp.net/attachments/1455285113871929354/1457287995819294802/image.png?ex=69635db5&is=69620c35&hm=0e8dc131ecfe17505f5c11db8464835e8cfd7e87f6052b3889cfbb8c8dd2cd3c&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455285113871929354/1457287996264157194/image.png?ex=69635db5&is=69620c35&hm=563147ee83df008e5b91ed59d73971b77ec8ae08b0ce7f7218eaace27520b3d6&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => Another body and bag checking on this individual while he was hanging around the corner closely to his faction's hood
+)
+
+[2026-01-10 19:23:49] Bail report saved successfully
+[2026-01-10 19:23:49] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:24:49] Bail Report POST received
+[2026-01-10 19:24:49] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Seno Parulian
+    [check_datetime] => 2026-01-04T21:56
+    [photo_evidence] => https://media.discordapp.net/attachments/1455285113871929354/1457386274611658763/image.png?ex=6963107c&is=6961befc&hm=13a9d8b7219028897c283ef7a34d58b7edb5571bd16d87c23b6358feed263dbd&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455285113871929354/1457386275362312335/image.png?ex=6963107c&is=6961befc&hm=ea6b143d7a881d04a466ae0e121c8761f71d333b5751ee5840a824904e83edac&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => No illegal items found on this individual
+)
+
+[2026-01-10 19:24:49] Bail report saved successfully
+[2026-01-10 19:24:49] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:25:55] Bail Report POST received
+[2026-01-10 19:25:55] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Seno Parulian
+    [check_datetime] => 2026-01-06T16:14
+    [photo_evidence] => https://media.discordapp.net/attachments/1455285113871929354/1458025871142293504/image.png?ex=696369e8&is=69621868&hm=b7c58e4fbf0c24caa82afd58389b1039790831352bcad62267ea503dbdfd2d18&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455285113871929354/1458025871691743316/image.png?ex=696369e8&is=69621868&hm=1ed9275482e336ca8d44b80d73087a798b89732c65fd20822c10f7f25bb2d216&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was getting checked in front of his faction's hood and no illegal item was found
+)
+
+[2026-01-10 19:25:55] Bail report saved successfully
+[2026-01-10 19:25:55] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:27:31] Bail Report POST received
+[2026-01-10 19:27:31] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Tyler Durden
+    [check_datetime] => 2026-01-07T16:01
+    [photo_evidence] => https://media.discordapp.net/attachments/1458382857075556474/1458385129398337607/image.png?ex=696366fe&is=6962157e&hm=764347d21ac308d62601d5002483b6ee6dcb908aa0f36f9251437c9b0fdce919&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458382857075556474/1458385130249912411/image.png?ex=696366fe&is=6962157e&hm=020d42dde44f4719aa87e203dea41ca581552dffd00b7b9fcf38ec92f4deed2b&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was found hanging around Carnaval area and didnt carrying any illegal items
+)
+
+[2026-01-10 19:27:31] Bail report saved successfully
+[2026-01-10 19:27:31] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:29:31] Bail Report POST received
+[2026-01-10 19:29:31] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-06T13:22
+    [photo_evidence] => https://media.discordapp.net/attachments/1455174206747574521/1457982602148319385/image.png?ex=6963419c&is=6961f01c&hm=cb96486b67238882bf2125d4709e893e6d29b0883380c9810bd01bdc5efc3f1a&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455174206747574521/1457982602765140091/image.png?ex=6963419c&is=6961f01c&hm=736a9d46c63cbb7e4158d28e25b5928a079bf00fe5b22200ed4d1295216efe1e&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was hanging around Carnaval area along with his homies and didnt engange in any illegal activities. However, this individual was on HIGH WARRANT status
+)
+
+[2026-01-10 19:29:31] Bail report saved successfully
+[2026-01-10 19:29:31] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:31:22] Bail Report POST received
+[2026-01-10 19:31:22] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-07T15:49
+    [photo_evidence] => https://media.discordapp.net/attachments/1455174206747574521/1458382146283769970/image.png?ex=69636437&is=696212b7&hm=bc0630fd7e4417e8ee2750239ac8c50600f9ed538760365cb50d11808ff88a62&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455174206747574521/1458382146858258577/image.png?ex=69636437&is=696212b7&hm=b8ac6cc9b9d08876fe3ed345eda56871947f6b76f22f26f2073425ca44728842&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was found again hanging around Carnaval area but he changed his appearance, short haircut and didnt wear his faction's identity
+)
+
+[2026-01-10 19:31:22] Bail report saved successfully
+[2026-01-10 19:31:22] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:33:52] Bail Report POST received
+[2026-01-10 19:33:52] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Ruuna Kaeda
+    [check_datetime] => 2026-01-08T20:28
+    [photo_evidence] => https://media.discordapp.net/attachments/1458814126133481514/1458814546134433874/image.png?ex=6962fcab&is=6961ab2b&hm=d83a4b2efb3c780d21b7918d3f4911dc7ba73b1a5a4bc2ecc3b704dac123d493&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458814126133481514/1458814546771841095/image.png?ex=6962fcab&is=6961ab2b&hm=e26a1762538e157c54da54ad99fcd59137bcad49691cd690ad5c8976536de1da&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458814126133481514/1458814547484999680/image.png?ex=6962fcab&is=6961ab2b&hm=775bbb90a68e5f82d7cb1129f7daf4285b5fa81561ca2138826e8822418ea404&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This person is on court verdict case domestic terrorism. She was bailed out by her attorney, Marie Jane Laurent and ankle monitor was installed around his left leg
+)
+
+[2026-01-10 19:33:52] Bail report saved successfully
+[2026-01-10 19:33:52] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:34:21] Bail Report POST received
+[2026-01-10 19:34:21] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Ruuna Kaeda
+    [check_datetime] => 2026-01-08T20:28
+    [photo_evidence] => https://media.discordapp.net/attachments/1458814126133481514/1458814546134433874/image.png?ex=6962fcab&is=6961ab2b&hm=d83a4b2efb3c780d21b7918d3f4911dc7ba73b1a5a4bc2ecc3b704dac123d493&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458814126133481514/1458814546771841095/image.png?ex=6962fcab&is=6961ab2b&hm=e26a1762538e157c54da54ad99fcd59137bcad49691cd690ad5c8976536de1da&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458814126133481514/1458814547484999680/image.png?ex=6962fcab&is=6961ab2b&hm=775bbb90a68e5f82d7cb1129f7daf4285b5fa81561ca2138826e8822418ea404&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This person is on court verdict case domestic terrorism. She was bailed out by her attorney, Marie Jane Laurent and ankle monitor was installed around her left leg
+)
+
+[2026-01-10 19:34:21] Bail report saved successfully
+[2026-01-10 19:34:21] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:36:57] Bail Report POST received
+[2026-01-10 19:36:57] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Uzi Fukushima
+    [check_datetime] => 2026-01-09T14:11
+    [photo_evidence] => https://media.discordapp.net/attachments/1458408557325193226/1459082119488995390/image.png?ex=69634d1d&is=6961fb9d&hm=97e8408d225421f2ae442e50871579caa6a8cfda6823a642e1f4a991e0dbd137&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458408557325193226/1459082120130592901/image.png?ex=69634d1d&is=6961fb9d&hm=d94e6825193dccdc7afcc6d25e17cc6df35487b1c3b1a4e7eb143bd2be0330f5&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual wasnt carrying any illegal items nor enganging in any illegal activities. This individual is on court verdict domestic terrorism.
+)
+
+[2026-01-10 19:36:57] Bail report saved successfully
+[2026-01-10 19:36:57] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:38:43] Bail Report POST received
+[2026-01-10 19:38:43] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Al Mclovin
+    [check_datetime] => 2026-01-08T20:44
+    [photo_evidence] => https://media.discordapp.net/attachments/1458487923216224266/1458818751817580768/image.png?ex=69630095&is=6961af15&hm=9d8b279258265badca248a61547fa1354ee5b2518a801267b05fdcbc6ece8394&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458487923216224266/1458818752643862588/image.png?ex=69630096&is=6961af16&hm=7a1aa57e10cc5cfb69295ff5792c683b8312c299755f008e45ab28ad194f46e1&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458487923216224266/1458818753310752903/image.png?ex=69630096&is=6961af16&hm=be0d53f41b69207969ffb45c461e16aa93023b496b5d8dae1ff9e925f7f7eced&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was caught by the SWAT team because he is wanted by the LEO because of west movement case
+)
+
+[2026-01-10 19:38:43] Bail report saved successfully
+[2026-01-10 19:38:43] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:40:16] Bail Report POST received
+[2026-01-10 19:40:16] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Al Mclovin
+    [check_datetime] => 2026-01-09T14:59
+    [photo_evidence] => https://media.discordapp.net/attachments/1458487923216224266/1459094200653054040/image.png?ex=6963585e&is=696206de&hm=35a01cf4791ed9630b6c00374eb76fa7b6f663512cfc3fc5939e703ea60b117d&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458487923216224266/1459094201470812160/image.png?ex=6963585e&is=696206de&hm=bd91d7c7631891acb5f8709101647271fbf1c76456450956ca0539283fd530d5&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was very cooperative and came directly to DOC correctional facility to get ankle monitor installed and checking
+)
+
+[2026-01-10 19:40:16] Bail report saved successfully
+[2026-01-10 19:40:16] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:41:26] Bail Report POST received
+[2026-01-10 19:41:26] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Zanagi Maji
+    [check_datetime] => 2026-01-08T23:06
+    [photo_evidence] => https://media.discordapp.net/attachments/1458854482808147998/1458854486331101265/image.png?ex=696321dd&is=6961d05d&hm=d6a1557ba0511f8c78814f7e8b9401f5ee27891283dda2f224e00739070ce8cc&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458854482808147998/1458854486998257695/image.png?ex=696321dd&is=6961d05d&hm=67015c57ecde24f742ca9383a19cffb578108d9197cfe86434b16252deafbab9&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual came directly to have his ankle monitor installed and checking
+)
+
+[2026-01-10 19:41:26] Bail report saved successfully
+[2026-01-10 19:41:26] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:43:01] Bail Report POST received
+[2026-01-10 19:43:01] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Zanagi Maji
+    [check_datetime] => 2026-01-09T15:00
+    [photo_evidence] => https://media.discordapp.net/attachments/1458854482808147998/1459094476382273616/image.png?ex=6963589f&is=6962071f&hm=208c656b2332e3ee2a451c02fbe07f4592bb4127f3af3e860d7b2ff3a6934df0&=&format=webp&quality=lossless&width=1423&height=800
+    [notes] => This person came directly to Bolingbroke Penitentiary to have his daily checking from BEA officer, however one lockpick was found but the officer decided to let it go and this individual was only given verbal warning
+)
+
+[2026-01-10 19:43:01] Bail report saved successfully
+[2026-01-10 19:43:01] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:44:13] Bail Report POST received
+[2026-01-10 19:44:13] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Rusdi Abuy Walker
+    [check_datetime] => 2026-01-09T15:59
+    [photo_evidence] => https://media.discordapp.net/attachments/1458820915738575071/1459109401268064356/image.png?ex=69636686&is=69621506&hm=f6d0f97f6e2521ae47700d026727999a664338d75bd6893792abf2cb45bea6c4&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458820915738575071/1459109401657868424/image.png?ex=69636686&is=69621506&hm=e4a59406ce8b77ab0abb4e45cd0bd40602782a5959c754a8c72e493c2071ffa2&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual came to Bolingbroke Penitentiary to have his ankle monitor installed and checking
+)
+
+[2026-01-10 19:44:13] Bail report saved successfully
+[2026-01-10 19:44:13] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:45:42] Bail Report POST received
+[2026-01-10 19:45:42] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Beren Winata
+    [check_datetime] => 2026-01-09T20:37
+    [photo_evidence] => https://media.discordapp.net/attachments/1459178831213625582/1459179352355770534/image.png?ex=6962feeb&is=6961ad6b&hm=ffe24bfa2df5864cf8081a436661ecc2cfb5bd65679618c68e683370db476c30&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459178831213625582/1459179352808751126/image.png?ex=6962feeb&is=6961ad6b&hm=9a35978ed71e82c8dd584ec0a476f8d6590b3fa4bf43d6082462714d06f54a56&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual have his ankle monitor installed and checked before he was being released from the correctional facility
+)
+
+[2026-01-10 19:45:42] Bail report saved successfully
+[2026-01-10 19:45:42] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:46:13] Bail Report POST received
+[2026-01-10 19:46:13] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Beren Winata
+    [check_datetime] => 2026-01-09T20:37
+    [photo_evidence] => https://media.discordapp.net/attachments/1459178831213625582/1459179352355770534/image.png?ex=6962feeb&is=6961ad6b&hm=ffe24bfa2df5864cf8081a436661ecc2cfb5bd65679618c68e683370db476c30&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459178831213625582/1459179352808751126/image.png?ex=6962feeb&is=6961ad6b&hm=9a35978ed71e82c8dd584ec0a476f8d6590b3fa4bf43d6082462714d06f54a56&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459178831213625582/1459179353207345224/image.png?ex=6962feec&is=6961ad6c&hm=4681dd3c627eaf1a2ee5198b85f90c7afc5954014ab7da2bc535000e01a4ebd8&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual have his ankle monitor installed and checked before he was being released from the correctional facility
+)
+
+[2026-01-10 19:46:13] Bail report saved successfully
+[2026-01-10 19:46:13] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:47:15] Bail Report POST received
+[2026-01-10 19:47:15] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Logi Tokyo
+    [check_datetime] => 2026-01-09T21:07
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1459186772247576657/1459186773656600616/image.png?ex=696305d5&is=6961b455&hm=cba0c48468aedb4a6210f3666eb3cf170d48375403610f354c3f3c05607a4f82&
+    [notes] => This individual was having her ankle monitor installed before leaving the Bolingbroke Penitentiary
+)
+
+[2026-01-10 19:47:15] Bail report saved successfully
+[2026-01-10 19:47:15] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:48:50] Bail Report POST received
+[2026-01-10 19:48:50] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Marine Hoover
+    [check_datetime] => 2026-01-09T22:13
+    [photo_evidence] => https://media.discordapp.net/attachments/1459181297011392572/1459203399689044140/image.png?ex=69631551&is=6961c3d1&hm=c24fbf621a8a9ef414465746931a5ace1addddb4fa1b7e7da57bcf46d59deaef&=&format=webp&quality=lossless&width=1423&height=800,https://media.discordapp.net/attachments/1459181297011392572/1459181298424746005/image.png?ex=696300bb&is=6961af3b&hm=c337141df15a78345fbe483ec8362cbf8f377987c2a36b95f5581b8ebad0b1a9&=&format=webp&quality=lossless&width=1423&height=800
+    [notes] => This individual was installed ankle monitor around his left leg before leaving Bolingbroke Penitentiary
+)
+
+[2026-01-10 19:48:50] Bail report saved successfully
+[2026-01-10 19:48:50] Redirecting to /doc/forms/bail_report
+[2026-01-10 19:49:47] Bail Report POST received
+[2026-01-10 19:49:47] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Asra Demar
+    [check_datetime] => 2026-01-09T22:15
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1459203822877544601/1459203825834393834/image.png?ex=69626cf6&is=69611b76&hm=0ecd41d8d6e29fbe42b83ff15228df0e058c2906ae5451e53a53cd09a13a2267&
+    [notes] => This individual was having his ankle monitor installed before leaving Bolingbroke Penitentiary
+)
+
+[2026-01-10 19:49:47] Bail report saved successfully
+[2026-01-10 19:49:47] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:06:09] Bail Report POST received
+[2026-01-10 20:06:09] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Flip Flop
+    [check_datetime] => 2026-01-09T22:32
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1458692566798172265/1459208285960802454/image.png?ex=6962711e&is=69611f9e&hm=a283f208be9530e21640dc730bd87f8cb8cc5a2c55626fb22cab136bcc874f0b&,https://cdn.discordapp.com/attachments/1458692566798172265/1459208286376300595/image.png?ex=6962711e&is=69611f9e&hm=60ca711c73e73ef73200f858da09792ead534f2f984e236baa921b33c9466e97&,https://media.discordapp.net/attachments/1458692566798172265/1459208286887874560/image.png?ex=6962711e&is=69611f9e&hm=a8b432e78a2c4a57f64bd51f0f3f124e96814b226817b10e4bac48c34052569a&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual have his ankle monitor installed and checking before leaving Bolingbroke Penitentiary
+)
+
+[2026-01-10 20:06:09] Bail report saved successfully
+[2026-01-10 20:06:09] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:07:33] Bail Report POST received
+[2026-01-10 20:07:33] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => John Maroon
+    [check_datetime] => 2026-01-03T21:12
+    [photo_evidence] => https://media.discordapp.net/attachments/1455459711561498699/1457013798618530035/image.png?ex=69630717&is=6961b597&hm=d4ea791d176c68fabe70417870d8f63a43f61eea13bf42287d5db79e6a55560a&=&format=webp&quality=lossless&width=1421&height=800,https://cdn.discordapp.com/attachments/1455459711561498699/1457013799445070006/image.png?ex=69630717&is=6961b597&hm=a74394a632e0323957f8fa610b2e1f91f298cc18d92f0da77ef2bf9fd2b4b4d4&,https://cdn.discordapp.com/attachments/1455459711561498699/1457013800191393995/image.png?ex=69630717&is=6961b597&hm=73d735ed6da04e28ee55b378fc599d19e6b230ae739cecd770b1814441df7882&
+    [notes] => This individual came to Bolingbroke Penitentiary to have his ankle monitor installed and checking
+)
+
+[2026-01-10 20:07:33] Bail report saved successfully
+[2026-01-10 20:07:33] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:08:55] Bail Report POST received
+[2026-01-10 20:08:55] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => John Maroon
+    [check_datetime] => 2026-01-05T01:12
+    [photo_evidence] => https://media.discordapp.net/attachments/1455459711561498699/1457436514534297702/image.png?ex=69633f46&is=6961edc6&hm=72b5c2726908d750b84aedddc1b21606a5666172e584d558ae88f233d3f91b40&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455459711561498699/1457436514920300616/image.png?ex=69633f47&is=6961edc7&hm=639bd00b08a22fca9ca9b250e0dd64f5b4eac622e941c88431cba0ec8a33dfae&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455459711561498699/1457436515343794450/image.png?ex=69633f47&is=6961edc7&hm=7104e0dfb69f8c35c76e2260bd82fad5e4a76917ba3db71d8d3e4661cc054f06&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual came directly to Bolingbroke Penitentiary to have his ankle monitor installed and checked
+)
+
+[2026-01-10 20:08:55] Bail report saved successfully
+[2026-01-10 20:08:55] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:10:05] Bail Report POST received
+[2026-01-10 20:10:05] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => John Maroon
+    [check_datetime] => 2026-01-06T15:38
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1455459711561498699/1458016883931480185/image.png?ex=69636189&is=69621009&hm=553ea07006d4bda54d66532fb7075c37eb19562ec5a016c17ee992004a1bfeb1&,https://cdn.discordapp.com/attachments/1455459711561498699/1458016884548173845/image.png?ex=69636189&is=69621009&hm=b0f710d5106f851cd1bb7a4cb2ab001a1fafabec4f3797cf06f907cbefc562d5&
+    [notes] => This individual was found hanging around Chumas and have his daily checked by the BEA officers
+)
+
+[2026-01-10 20:10:05] Bail report saved successfully
+[2026-01-10 20:10:05] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:11:14] Bail Report POST received
+[2026-01-10 20:11:14] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => John Maroon
+    [check_datetime] => 2026-01-07T14:37
+    [photo_evidence] => https://media.discordapp.net/attachments/1455459711561498699/1458363928278204518/image.png?ex=6963533f&is=696201bf&hm=c8e792a91d850ec7c2c21017233f26837717895135566098bfaa388e72be3e43&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455459711561498699/1458363928806428733/image.png?ex=6963533f&is=696201bf&hm=5f52d95352abeeba108394427b32774011a5766a3c30bd29c54772ca50b0be01&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual have his ankle monitor installed and checked while working at 969 garage
+)
+
+[2026-01-10 20:11:14] Bail report saved successfully
+[2026-01-10 20:11:14] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:12:27] Bail Report POST received
+[2026-01-10 20:12:27] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => John Maroon
+    [check_datetime] => 2026-01-09T21:51
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1455459711561498699/1459197987572940892/image.png?ex=69631046&is=6961bec6&hm=b92c7a3fcd2c6f672ba8dadebe536556e6f27c26171ddba6403960e26bd96a46&,https://cdn.discordapp.com/attachments/1455459711561498699/1459197988139438101/image.png?ex=69631046&is=6961bec6&hm=282fe865ca7c2b94d22894afabe30f8f0d6879ac926af42cd1f54d685ac09aff&
+    [notes] => Came directly to Bolingbroke Penitentiary to have his ankle monitor installed and checked
+)
+
+[2026-01-10 20:12:27] Bail report saved successfully
+[2026-01-10 20:12:27] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:13:44] Bail Report POST received
+[2026-01-10 20:13:44] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Andrew Standford
+    [check_datetime] => 2026-01-09T15:18
+    [photo_evidence] => https://media.discordapp.net/attachments/1458854108189429871/1459098890019274844/image.png?ex=69635cbc&is=69620b3c&hm=dcbb989bfe86204dd45766550fc8f802af98704903da62c44eb8463b31679574&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458854108189429871/1459098890891694110/image.png?ex=69635cbc&is=69620b3c&hm=82d93bac245d8c94c8808e5c20215bff61a1a0aa33d4222043976a47c2a5b5a3&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was getting checked by the BEA officer in front of his faction's hood at Roxwood
+)
+
+[2026-01-10 20:13:44] Bail report saved successfully
+[2026-01-10 20:13:44] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:14:52] Bail Report POST received
+[2026-01-10 20:14:52] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Andrew Standford
+    [check_datetime] => 2026-01-09T22:11
+    [photo_evidence] => https://media.discordapp.net/attachments/1458854108189429871/1459202885219913922/image.png?ex=696314d6&is=6961c356&hm=590098d2f3cdb59978bfc7c9def766c24c5d7fe4b5b349dc47b796c06304bfe1&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458854108189429871/1459202885777625264/image.png?ex=696314d6&is=6961c356&hm=fbd57339f159e77eb83b0ad2536970a0d48d6b662afa6041ed9aca01b839dc82&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual came directly to Bolingbroke Penitentiary to have his ankle monitor installed and getting checked by the BEA officer
+)
+
+[2026-01-10 20:14:52] Bail report saved successfully
+[2026-01-10 20:14:52] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:15:47] Bail Report POST received
+[2026-01-10 20:15:47] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-01T23:32
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/K1xh9uw9BgDG.png,https://media.discordapp.net/attachments/1455606495436738661/1456324236246515720/image.png?ex=696327e3&is=6961d663&hm=2b179f8a55361268042b9a8949c242e11c9588b0980a1b397d7898b1493496c5&=&format=webp&quality=lossless&width=1423&height=800
+    [notes] => This individual was found hanging around carnaval wearing red bomber jacket with oriental styled patterns. He had no illegal items and did not engage in any illegal activity. He also did not leave the city detention zone and remained within Los Santos City
+)
+
+[2026-01-10 20:15:47] Bail report saved successfully
+[2026-01-10 20:15:47] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:17:09] Bail Report POST received
+[2026-01-10 20:17:09] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-03T14:14
+    [photo_evidence] => https://media.discordapp.net/attachments/1455606495436738661/1456908557474730139/image.png?ex=69634dd4&is=6961fc54&hm=55a42ad34372f4cb9aa823629f6351f2ac9ed2a64994fa0929a8989801ee8c7b&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455606495436738661/1456908558149877780/image.png?ex=69634dd4&is=6961fc54&hm=15ce9a39ac5e3e5eb087e27e346aa08bddc82f3c185d008ae8be11fe4ada9b3c&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was getting his daily body and bag checking and the BEA officers didnt found any illegal items
+)
+
+[2026-01-10 20:17:09] Bail report saved successfully
+[2026-01-10 20:17:09] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:18:04] Bail Report POST received
+[2026-01-10 20:18:04] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-05T14:16
+    [photo_evidence] => https://media.discordapp.net/attachments/1455606495436738661/1457633766918066315/image.png?ex=69634e3b&is=6961fcbb&hm=84e73600497acaaaefc857c39063372e1a36a11c600dd09237888e66bfb85664&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455606495436738661/1457633767580635187/image.png?ex=69634e3b&is=6961fcbb&hm=22db32ded84fdde463052e3ded1c6afa5fe254414590a8199ba0c0ea4d5f7d8d&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => BEA officer came to his faction's hood to have his daily body and bag checking
+)
+
+[2026-01-10 20:18:04] Bail report saved successfully
+[2026-01-10 20:18:04] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:19:00] Bail Report POST received
+[2026-01-10 20:19:00] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-05T20:40
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1455606495436738661/1457730441384820807/image.png?ex=6962ff84&is=6961ae04&hm=3d2580a3e2b6ec43cf18bdbfe9decf63c45036370a0ad5498cc1a8b9d1e55070&,https://cdn.discordapp.com/attachments/1455606495436738661/1457730441946726421/image.png?ex=6962ff84&is=6961ae04&hm=bb32840def75209e33590a4d1e5345f20b96d2bf1e3cc59d26bef49c8e12b045&,https://cdn.discordapp.com/attachments/1455606495436738661/1457730442550579244/image.png?ex=6962ff84&is=6961ae04&hm=58f90eef582965935c61f07ea550b9f69a44721181a26eee2e85999dd296770e&
+    [notes] => This individual was very cooperative and the BEA officer didnt found any illegal items
+)
+
+[2026-01-10 20:19:00] Bail report saved successfully
+[2026-01-10 20:19:00] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:20:03] Bail Report POST received
+[2026-01-10 20:20:03] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-06T13:19
+    [photo_evidence] => https://media.discordapp.net/attachments/1455606495436738661/1457981797005787358/image.png?ex=696340dc&is=6961ef5c&hm=198137fc7216ac18b4d54b171576d5aad2c8bf47c3cab15c28072f3ac7396729&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455606495436738661/1457981797471096950/image.png?ex=696340dc&is=6961ef5c&hm=a8874c1be8561965c317a86c9ba51e9fc7df59a12dc27835718333cd87659e74&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => The BEA officer didnt found any illegal items carried by this individual
+)
+
+[2026-01-10 20:20:03] Bail report saved successfully
+[2026-01-10 20:20:03] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:20:52] Bail Report POST received
+[2026-01-10 20:20:52] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-07T14:19
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1455606495436738661/1458359279269445672/image.png?ex=69634eeb&is=6961fd6b&hm=d6d0349269f13309850380df9e6997df887f32eb80b4a016ba658af450a83f61&,https://cdn.discordapp.com/attachments/1455606495436738661/1458359279923757250/image.png?ex=69634eeb&is=6961fd6b&hm=d23f1d36c181e895f7214b076bed2ba1e35a8b5c3bad9cebdd0da2ebe58ac1e5&
+    [notes] => The BEA officer didnt found any illegal items carried by this individual
+)
+
+[2026-01-10 20:20:52] Bail report saved successfully
+[2026-01-10 20:20:52] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:21:52] Bail Report POST received
+[2026-01-10 20:21:52] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-08T22:11
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1455606495436738661/1458840462004588678/image.png?ex=696314ce&is=6961c34e&hm=31d7ae3be5d7c6fb23aa9adb12962901d04624bf392650f438e49b444a314c98&,https://media.discordapp.net/attachments/1455606495436738661/1458840469432959148/image.png?ex=696314cf&is=6961c34f&hm=270ced7a3dc24a22846c1724822d39fd2483e65d1536e812799683bcea8a9792&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1455606495436738661/1458840470040875274/image.png?ex=696314d0&is=6961c350&hm=be2dd66aa4db880bcb70dc88ada2a00dbdd1480a9302a027374a8c34efa10c8d&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual came directly to the facility to have his body and bag checked and the BEA officer didnt found any illegal items
+)
+
+[2026-01-10 20:21:52] Bail report saved successfully
+[2026-01-10 20:21:52] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:22:52] Bail Report POST received
+[2026-01-10 20:22:52] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-09T14:16
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1455606495436738661/1459083425242939463/image.png?ex=69634e55&is=6961fcd5&hm=044e6093330577d36ef8b7ff4ec42b096044c4a2adfc14d72849e06670788e3b&,https://cdn.discordapp.com/attachments/1455606495436738661/1459083425729347788/image.png?ex=69634e55&is=6961fcd5&hm=3b503afc88dfe0f81b0bd6c613c4fa862f3b0e7701e30b01d24cc6fe9347840b&
+    [notes] => This individual was wearing skull mask and tactical gear when he was having his ankle monitor installed and bag checking
+)
+
+[2026-01-10 20:22:52] Bail report saved successfully
+[2026-01-10 20:22:52] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:23:43] Bail Report POST received
+[2026-01-10 20:23:43] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-10T16:02
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1455606495436738661/1459472543240163358/image.png?ex=69636739&is=696215b9&hm=f2a9b1e8e91075536fa193494ae7345fbf1b38e7c37a80302a1f09cbae3165ef&,https://media.discordapp.net/attachments/1455606495436738661/1459472543793676410/image.png?ex=6963673a&is=696215ba&hm=ca3b4ff4fb03639fedeaafa52b5b179efeb8e0cc3c1d8d6e7c39bea331d30345&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual didnt carry any illegal items in his bag and was found hanging around his faction's hood
+)
+
+[2026-01-10 20:23:43] Bail report saved successfully
+[2026-01-10 20:23:43] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:24:48] Bail Report POST received
+[2026-01-10 20:24:48] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Simon Zervanos
+    [check_datetime] => 2026-01-10T16:11
+    [photo_evidence] => https://media.discordapp.net/attachments/1459474701721276619/1459474816305205309/image.png?ex=69636957&is=696217d7&hm=4ec3b8dfb0fb1fa6f7511af5debae4b79181115fc699d16052970ce4dccb5c71&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459474701721276619/1459474817051922443/image.png?ex=69636958&is=696217d8&hm=a9417a01fe54da3046a066627bff7edcb43507cc116734131ae0fe2135a8dcb5&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was found hanging around RAGE's hood and didnt engange nor carrying any illegal items
+)
+
+[2026-01-10 20:24:48] Bail report saved successfully
+[2026-01-10 20:24:48] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:26:03] Bail Report POST received
+[2026-01-10 20:26:03] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Ujang Palmer
+    [check_datetime] => 2026-01-09T15:07
+    [photo_evidence] => https://media.discordapp.net/attachments/1459096075947212841/1459096278784020648/image.png?ex=69635a4d&is=696208cd&hm=36d5275dd423a1215e6f82d1ca5c6f91fc6545771db7bb2bb2988901337bf1df&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459096075947212841/1459096279199125687/image.png?ex=69635a4d&is=696208cd&hm=b64808607d367e3c868e081b641c26de03de7fcca344d2d28ebdcf96a88673b1&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was found in front of Sandy Shores's Binco near the correctional facility and the BEA officer didnt found any illegal items carried
+)
+
+[2026-01-10 20:26:03] Bail report saved successfully
+[2026-01-10 20:26:03] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:27:22] Bail Report POST received
+[2026-01-10 20:27:22] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Ujang Palmer
+    [check_datetime] => 2026-01-09T21:30
+    [photo_evidence] => https://media.discordapp.net/attachments/1459096075947212841/1459192708643160249/image.png?ex=69630b5c&is=6961b9dc&hm=0879afa48e56aa2830e80d1a14ae30fa3965de4d15011e84a748a51699a267f5&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459096075947212841/1459192709557256222/image.png?ex=69630b5c&is=6961b9dc&hm=b5c89efc5e8afdaff4ba70204e60c05b04599fc669442f2f9e9b420265545d30&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was found hustling pizzas around the Sandy Shores area and the BEA officer didnt found any illegal items carried
+)
+
+[2026-01-10 20:27:22] Bail report saved successfully
+[2026-01-10 20:27:22] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:27:49] Bail Report POST received
+[2026-01-10 20:27:49] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Ujang Palmer
+    [check_datetime] => 2026-01-09T21:30
+    [photo_evidence] => https://media.discordapp.net/attachments/1459096075947212841/1459192708643160249/image.png?ex=69630b5c&is=6961b9dc&hm=0879afa48e56aa2830e80d1a14ae30fa3965de4d15011e84a748a51699a267f5&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459096075947212841/1459192709557256222/image.png?ex=69630b5c&is=6961b9dc&hm=b5c89efc5e8afdaff4ba70204e60c05b04599fc669442f2f9e9b420265545d30&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459096075947212841/1459192811902603274/image.png?ex=69630b74&is=6961b9f4&hm=a91359bbb9550c64bdaf4ecfc11a5190812b6bd141c80570ec0472ab9ae1aa6c&=&format=webp&quality=lossless&width=1423&height=800
+    [notes] => This individual was found hustling pizzas around the Sandy Shores area and the BEA officer didnt found any illegal items carried
+)
+
+[2026-01-10 20:27:49] Bail report saved successfully
+[2026-01-10 20:27:49] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:29:05] Bail Report POST received
+[2026-01-10 20:29:05] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Ujang Palmer
+    [check_datetime] => 2026-01-10T16:30
+    [photo_evidence] => https://media.discordapp.net/attachments/1459096075947212841/1459479605579747401/image.png?ex=69636dcd&is=69621c4d&hm=a89538e7d47095fcf81592842e0a48d86f48ab07aa3dee9ea699f2ef4f3cf239&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459096075947212841/1459479606389375163/image.png?ex=69636dcd&is=69621c4d&hm=c568426270e0c8969b822740dcdc30f56a989be8f66f4fbc0ca8929fac881272&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was running from the BEA officer at Sandy Shores area while he was hustling pizzas and later was found at the LSIA and have his body and bag checked
+)
+
+[2026-01-10 20:29:05] Bail report saved successfully
+[2026-01-10 20:29:05] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:30:02] Bail Report POST received
+[2026-01-10 20:30:02] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Mamat Kuplek
+    [check_datetime] => 2026-01-10T16:20
+    [photo_evidence] => https://media.discordapp.net/attachments/1459186916137107539/1459477013466316850/image.png?ex=69636b63&is=696219e3&hm=50b58cebcee1d4bbb8a39301fd125b7dc7c0a1f390ea1e8ed5c80d1042a19d2d&=&format=webp&quality=lossless&width=1423&height=800
+    [notes] => This individual was found at the mining area and the BEA officer didnt found any illegal items carried
+)
+
+[2026-01-10 20:30:02] Bail report saved successfully
+[2026-01-10 20:30:02] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:31:17] Bail Report POST received
+[2026-01-10 20:31:17] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Thomas Gunawan
+    [check_datetime] => 2026-01-07T15:50
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1458370099923779740/1458382245797691518/image.png?ex=6963644e&is=696212ce&hm=cc93a4761f591fab01a1f6726a86b5747c778aef322d3dfefa16afd519e65741&,https://media.discordapp.net/attachments/1458370099923779740/1458382246242156650/image.png?ex=6963644e&is=696212ce&hm=02d04db5cdb2c14c04e4d9140d0841e4c464ebfa2a102edb42dbf5d8c468cb4d&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was hanging around Sandy Shores area and hanging around with multiple person. The BEA officers didnt found any illegal items 
+)
+
+[2026-01-10 20:31:17] Bail report saved successfully
+[2026-01-10 20:31:17] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:32:20] Bail Report POST received
+[2026-01-10 20:32:20] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Thomas Gunawan
+    [check_datetime] => 2026-01-08T22:22
+    [photo_evidence] => https://media.discordapp.net/attachments/1458370099923779740/1458843396234809549/image.png?ex=69631789&is=6961c609&hm=d3b082fc26469ad5ad5738aa06ec78bfdb2ffe8f1aacaf47f8c0bdd9c0de6ec6&=&format=webp&quality=lossless&width=1423&height=800,https://media.discordapp.net/attachments/1458370099923779740/1458843974558027797/image.png?ex=69631813&is=6961c693&hm=23a995dc6542ab0412298932a3e79f41df1adf721a268c8afc0618bc0e554fb7&=&format=webp&quality=lossless&width=1423&height=800
+    [notes] => This individual came directly to the facility and have his ankle monitor installed and get checked by the BEA officer
+)
+
+[2026-01-10 20:32:20] Bail report saved successfully
+[2026-01-10 20:32:20] Redirecting to /doc/forms/bail_report
+[2026-01-10 20:33:21] Bail Report POST received
+[2026-01-10 20:33:21] POST data: Array
+(
+    [csrf_token] => f02a32fc3c50daa14b66ae8eeb494e4133ac15008aafbdb3837cecb8286ca134
+    [person_name] => Thomas Gunawan
+    [check_datetime] => 2026-01-10T17:28
+    [photo_evidence] => https://media.discordapp.net/attachments/1458370099923779740/1459494086804504630/image.png?ex=69637b4a&is=696229ca&hm=d0a1258537d0eaa504121c1fd67b4208763ac18abd9fb4f797817d80c1c54818&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458370099923779740/1459494087483854959/image.png?ex=69637b4a&is=696229ca&hm=fbea27e0dbc9afdd12e5a9b65ec5844a9fa4311db6eaec93046762854b091612&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was getting his body and bag checked by the BEA officers around Carnaval area
+)
+
+[2026-01-10 20:33:21] Bail report saved successfully
+[2026-01-10 20:33:21] Redirecting to /doc/forms/bail_report
+[2026-01-10 21:39:12] Bail Report POST received
+[2026-01-10 21:39:12] POST data: Array
+(
+    [csrf_token] => f87a964ff4c955292a9ba283f301764275690318b3107f4f00c260f42e4f9376
+    [person_name] => Carl Keedo
+    [check_datetime] => 2026-01-10T21:35
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/utCD0ywfPs1A.jpg
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/bRbtBL271mVV.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/08z47vx3Du13.png
+    [notes] => 
+)
+
+[2026-01-10 21:39:12] Bail report saved successfully
+[2026-01-10 21:39:12] Redirecting to /doc/forms/bail_report
+[2026-01-10 21:41:49] Bail Report POST received
+[2026-01-10 21:41:49] POST data: Array
+(
+    [csrf_token] => 66157986e58fddab349b00ad966777cdf6958644b753615704c9e7b8b048b02e
+    [person_name] => Carl Keedo
+    [check_datetime] => 2026-01-10T21:35
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/utCD0ywfPs1A.jpg
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/bRbtBL271mVV.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/08z47vx3Du13.png
+    [notes] => Location :
+
+
+
+This person came directly to Bolingbroke to have the ankle monitor installed.
+
+
+
+
+
+
+
+Explanation :
+
+
+
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-10 21:41:49] Bail report saved successfully
+[2026-01-10 21:41:49] Redirecting to /doc/forms/bail_report
+[2026-01-10 21:53:28] Bail Report POST received
+[2026-01-10 21:53:28] POST data: Array
+(
+    [csrf_token] => 1ad5587fef7a62cd19af70a4e14df0e66406c046841d72f1f3883fa848834da1
+    [person_name] => Zanagi Karamelo
+    [check_datetime] => 2026-01-10T22:50
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/Q3FZEvuWz1J7.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/iGIPd2Ns72Vg.png
+    [notes] => Location :
+This individual was found around Binco 342 coordinate.
+
+Explanation :
+This individual was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+
+Officer Involved :
+Ray Citato, John Nurdin, Zuu Rewa, Eliksir Jaya
+)
+
+[2026-01-10 21:53:28] Bail report saved successfully
+[2026-01-10 21:53:28] Redirecting to /doc/forms/bail_report
+[2026-01-10 21:53:58] Bail Report POST received
+[2026-01-10 21:53:58] POST data: Array
+(
+    [csrf_token] => 1ad5587fef7a62cd19af70a4e14df0e66406c046841d72f1f3883fa848834da1
+    [person_name] => Zanagi Karamelo
+    [check_datetime] => 2026-01-10T21:50
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/Q3FZEvuWz1J7.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/iGIPd2Ns72Vg.png
+    [notes] => Location :
+This individual was found around Binco 342 coordinate.
+
+Explanation :
+This individual was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+
+Officer Involved :
+Ray Citato, John Nurdin, Zuu Rewa, Eliksir Jaya
+)
+
+[2026-01-10 21:53:58] Bail report saved successfully
+[2026-01-10 21:53:58] Redirecting to /doc/forms/bail_report
+[2026-01-10 22:30:57] Bail Report POST received
+[2026-01-10 22:30:57] POST data: Array
+(
+    [csrf_token] => 66157986e58fddab349b00ad966777cdf6958644b753615704c9e7b8b048b02e
+    [person_name] => Janice L.Writz
+    [check_datetime] => 2026-01-10T22:29
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/dVGUe49pzQkI.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/BosEWdpbtSAM.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/O8tm1aXQsUm0.png
+    [notes] => 
+)
+
+[2026-01-10 22:30:57] Bail report saved successfully
+[2026-01-10 22:30:57] Redirecting to /doc/forms/bail_report
+[2026-01-10 22:31:13] Bail Report POST received
+[2026-01-10 22:31:13] POST data: Array
+(
+    [csrf_token] => 66157986e58fddab349b00ad966777cdf6958644b753615704c9e7b8b048b02e
+    [person_name] => Janice L.Writz
+    [check_datetime] => 2026-01-10T22:29
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/dVGUe49pzQkI.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/BosEWdpbtSAM.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/O8tm1aXQsUm0.png
+    [notes] => Location :
+
+
+
+This person came directly to Bolingbroke to have the ankle monitor installed.
+
+
+
+
+
+
+
+Explanation :
+
+
+
+This person was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-10 22:31:13] Bail report saved successfully
+[2026-01-10 22:31:13] Redirecting to /doc/forms/bail_report
+[2026-01-10 23:58:58] Bail Report POST received
+[2026-01-10 23:58:58] POST data: Array
+(
+    [csrf_token] => 24fb7781e1239b247f15e2a3bc58432a217577947afd2a890bc433923a62bc43
+    [person_name] => Asra Demar
+    [check_datetime] => 2026-01-10T23:26
+    [photo_evidence] => https://media.discordapp.net/attachments/1459203822877544601/1459584281507532891/image.png?ex=6963cf4a&is=69627dca&hm=29a500ec0656d1fb7fb12249394bfa9bf8002e6c846e4b3248931ea442063a41&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459203822877544601/1459584281918836938/image.png?ex=6963cf4a&is=69627dca&hm=77b11e4f63e039d2385d4ac09035203ffab373d5c29745ca9079980854fefa7f&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was found at Up N Atom and the BEA officers didnt found any illegal items carried by this individual
+)
+
+[2026-01-10 23:58:58] Bail report saved successfully
+[2026-01-10 23:58:58] Redirecting to /doc/forms/bail_report
+[2026-01-11 00:04:21] Bail Report POST received
+[2026-01-11 00:04:21] POST data: Array
+(
+    [csrf_token] => 24fb7781e1239b247f15e2a3bc58432a217577947afd2a890bc433923a62bc43
+    [person_name] => William D Junior
+    [check_datetime] => 2026-01-10T22:42
+    [photo_evidence] => https://media.discordapp.net/attachments/1433737159612960811/1459573040496115844/Screenshot_2026-01-10_223822.png?ex=6963c4d2&is=69627352&hm=786cdd912cdb3ecd8349ffc9e66e42f360bde9ec4dd5727179d87ed4ae0d50f5&=&format=webp&quality=lossless&width=1128&height=800,https://media.discordapp.net/attachments/1433737159612960811/1459573040860889230/Screenshot_2026-01-10_223937.png?ex=6963c4d2&is=69627352&hm=98c31c4d02e49266a3855cff849bb5ea82a5fbf792fb16a71fb299a4d050d8bf&=&format=webp&quality=lossless&width=1068&height=800
+    [notes] => This individual came directly to Bolingbroke Penitentiary. Ankle monitor was installed and get checked by Captain Sapri Dalzu
+)
+
+[2026-01-11 00:04:21] Bail report saved successfully
+[2026-01-11 00:04:21] Redirecting to /doc/forms/bail_report
+[2026-01-11 00:05:48] Bail Report POST received
+[2026-01-11 00:05:48] POST data: Array
+(
+    [csrf_token] => 24fb7781e1239b247f15e2a3bc58432a217577947afd2a890bc433923a62bc43
+    [person_name] => Luca Torres
+    [check_datetime] => 2026-01-10T23:00
+    [photo_evidence] => https://media.discordapp.net/attachments/1433737159612960811/1459577676095426642/Screenshot_2026-01-10_225627.png?ex=6963c923&is=696277a3&hm=c26888c6cca590e6d5c9cd5de9ae5df612876bf8765f8ebbdf19e9e87f067a4c&=&format=webp&quality=lossless&width=1326&height=800
+    [notes] => This individual came to Bolingbroke Penitentiary and have his ankle monitor installed by Captain Sapri Dalzu
+)
+
+[2026-01-11 00:05:48] Bail report saved successfully
+[2026-01-11 00:05:48] Redirecting to /doc/forms/bail_report
+[2026-01-11 00:06:40] Bail Report POST received
+[2026-01-11 00:06:40] POST data: Array
+(
+    [csrf_token] => 24fb7781e1239b247f15e2a3bc58432a217577947afd2a890bc433923a62bc43
+    [person_name] => George Anthony Teller
+    [check_datetime] => 2026-01-10T23:00
+    [photo_evidence] => https://media.discordapp.net/attachments/1433737159612960811/1459577677106122963/Screenshot_2026-01-10_225639.png?ex=6963c923&is=696277a3&hm=e5f5f62dd703d69d83a2d4d302af3633c6ed1604603dab94ed1199afc9426eb5&=&format=webp&quality=lossless&width=1229&height=800
+    [notes] => This individual came to Bolingbroke Penitentiary and have his ankle monitor installed by Captain Sapri Dalzu
+)
+
+[2026-01-11 00:06:40] Bail report saved successfully
+[2026-01-11 00:06:40] Redirecting to /doc/forms/bail_report
+[2026-01-11 00:09:14] Bail Report POST received
+[2026-01-11 00:09:14] POST data: Array
+(
+    [csrf_token] => af8feb5d4b6959277da8dd64d5ff5d806b6a426b7291942bcde3abd15a99c3ad
+    [person_name] => Bima Pratama
+    [check_datetime] => 2026-01-10T23:27
+    [photo_evidence] =>  https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/ptqgZ760YTHD.png
+ https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/TKGgOQkX75wg.png
+    [notes] => Location :
+This individual was found around at up n atom.
+
+Explanation :
+This individual was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+
+Officer Involved :
+Ray Citato, John Nurdin, Zuu Rewa, Eliksir Jaya
+)
+
+[2026-01-11 00:09:14] Bail report saved successfully
+[2026-01-11 00:09:14] Redirecting to /doc/forms/bail_report
+[2026-01-11 00:09:27] Bail Report POST received
+[2026-01-11 00:09:27] POST data: Array
+(
+    [csrf_token] => 24fb7781e1239b247f15e2a3bc58432a217577947afd2a890bc433923a62bc43
+    [person_name] => Franky Chen
+    [check_datetime] => 2026-01-10T21:32
+    [photo_evidence] => https://media.discordapp.net/attachments/1426824073824174152/1459555803081212027/qw1.jpg?ex=6963b4c4&is=69626344&hm=984c93ed9911588def5f3813ca24d920c4173f625d284041744a2d79d8bd6328&=&format=webp&width=1421&height=800,https://media.discordapp.net/attachments/1426824073824174152/1459555803676540948/qw2.jpg?ex=6963b4c4&is=69626344&hm=5d4aeb5d1d9565620b233e18f8cddf04689c7ee023e79bbacd94a76b65ec19a9&=&format=webp&width=1421&height=800,https://media.discordapp.net/attachments/1426824073824174152/1459555804683436052/qw3.jpg?ex=6963b4c5&is=69626345&hm=7261f1fbaa4244eb4fbd0a90d4d29e677f0398ca85b3ddf1197c795155a17add&=&format=webp&width=1421&height=800
+    [notes] => This individual came to Bolingbroke Penitentiary and have his ankle monitor installed thus checked by Command Scooria Alaydrus
+)
+
+[2026-01-11 00:09:27] Bail report saved successfully
+[2026-01-11 00:09:27] Redirecting to /doc/forms/bail_report
+[2026-01-11 00:11:29] Bail Report POST received
+[2026-01-11 00:11:29] POST data: Array
+(
+    [csrf_token] => 24fb7781e1239b247f15e2a3bc58432a217577947afd2a890bc433923a62bc43
+    [person_name] => Mamat Kuplek
+    [check_datetime] => 2026-01-10T21:32
+    [photo_evidence] => https://media.discordapp.net/attachments/1426824073824174152/1459555806881251437/qw5.jpg?ex=6963b4c5&is=69626345&hm=6ff463c95cfb02c3ac766643dd26018b07185b1c4020a4dd519b88849f676ee6&=&format=webp&width=1421&height=800,https://media.discordapp.net/attachments/1426824073824174152/1459555807434641541/qw6.jpg?ex=6963b4c5&is=69626345&hm=eb2637c3943e1b3ebb9c7ac9384ccf4bc26556a3c61b9352635dd1a5298b5e68&=&format=webp&width=1421&height=800,https://media.discordapp.net/attachments/1426824073824174152/1459555808294735949/qw7.jpg?ex=6963b4c5&is=69626345&hm=e559933d45ee8f737cdb9c175b020d0ba3023e3ca6cd6b3810f38b6b3aadfc7e&=&format=webp&width=1421&height=800
+    [notes] => This individual came to Bolingbroke Penitentiary and have his ankle monitor installed also get checked by Command Scooria Alaydrus
+)
+
+[2026-01-11 00:11:29] Bail report saved successfully
+[2026-01-11 00:11:29] Redirecting to /doc/forms/bail_report
+[2026-01-11 03:14:03] Bail Report POST received
+[2026-01-11 03:14:03] POST data: Array
+(
+    [csrf_token] => 4525b5c27595719413643e14535563819025b77b46e8b9d98ffc728b98220355
+    [person_name] => Uzi Fukushima
+    [check_datetime] => 2026-01-11T02:57
+    [photo_evidence] => https://media.discordapp.net/attachments/1446502021615194153/1459637265394565378/image.png?ex=696400a2&is=6962af22&hm=3a4de0c24abccd9c5fd063c16f8684d7e1461762ddec6c8b531e84d1238d9845&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1446502021615194153/1459637265776119951/image.png?ex=696400a2&is=6962af22&hm=baf92c4c8623e3cac02e6d8cbba798ac2dd90773d5549ed208906b329f86528a&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1446502021615194153/1459637266187157515/image.png?ex=696400a3&is=6962af23&hm=386b7350d0648450c0a7d55be1e6c03f2d49eb99243fd784bced1f1a538980d3&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This person was found near the Chumas area and didnt bring any illegal items when the BEA officer doing random checking and installed ankle monitor
+)
+
+[2026-01-11 03:14:03] Bail report saved successfully
+[2026-01-11 03:14:03] Redirecting to /doc/forms/bail_report
+[2026-01-11 19:40:22] Bail Report POST received
+[2026-01-11 19:40:22] POST data: Array
+(
+    [csrf_token] => 3231288a5de1c050bb6a42508937d26e2bc5cd2901422d316bf0e51ef76278c9
+    [person_name] => Uzi Fukushima
+    [check_datetime] => 2026-01-11T11:43
+    [photo_evidence] => https://media.discordapp.net/attachments/1446502021615194153/1459769648802173042/image.png?ex=69647bed&is=69632a6d&hm=eac795e29762b0a64889eee104b2f6a84c26272c6f36daca0aa15c0a1e3a2fee&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1446502021615194153/1459769649309945906/image.png?ex=69647bed&is=69632a6d&hm=4331a28665c1e097709ae74c433925442343753d90e9abee69efd943a930b94b&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual spent most of his time hanging around Alta Hospital at Sandy Shores. The BEA officer didnt found any illegal items
+)
+
+[2026-01-11 19:40:22] Bail report saved successfully
+[2026-01-11 19:40:22] Redirecting to /doc/forms/bail_report
+[2026-01-12 02:52:51] Bail Report POST received
+[2026-01-12 02:52:51] POST data: Array
+(
+    [csrf_token] => 89969c44edcea1f801928f8f7b47ec768f3766e69113881e25194695f881fa31
+    [person_name] => Bale Garcia
+    [check_datetime] => 2026-01-11T20:03
+    [photo_evidence] => https://media.discordapp.net/attachments/1458407212882858138/1459997549179048225/image.png?ex=6965502d&is=6963fead&hm=909337c6ff757b7ca9b491a20a280db71f3af96adfb1d0719ab9d98f2161c8eb&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458407212882858138/1459997550483476686/image.png?ex=6965502d&is=6963fead&hm=b082117ef6625983e9055675956c2169ac33065cd3ef1068d1c30066b17a9341&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was found working at the Queen Beach restaurant. Very cooperative and respectful towards the officer
+)
+
+[2026-01-12 02:52:51] Bail report saved successfully
+[2026-01-12 02:52:51] Redirecting to /doc/forms/bail_report
+[2026-01-12 02:56:12] Bail Report POST received
+[2026-01-12 02:56:12] POST data: Array
+(
+    [csrf_token] => 89969c44edcea1f801928f8f7b47ec768f3766e69113881e25194695f881fa31
+    [person_name] => Habis Maghrib
+    [check_datetime] => 2026-01-11T20:11
+    [photo_evidence] => https://media.discordapp.net/attachments/1458830241836433618/1459998860498829504/image.png?ex=69655165&is=6963ffe5&hm=48f1d725255cec4cb81f067f36396d817dfae848f2f1a81cb2c6cbfe2b11d9b4&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458830241836433618/1459998861194957026/image.png?ex=69655165&is=6963ffe5&hm=7f6b07da6d3c56ad3dc9b16ecad894cbb7e76aa998874da1108ef8e576fef027&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458830241836433618/1459998861685948731/image.png?ex=69655166&is=6963ffe6&hm=ceee28e4da23481a02756b174d0132ca7679e647e87994283dab17cde34fe18d&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was very coperative and the ankle monitor was installed by the BEA officer around the LSIA area
+)
+
+[2026-01-12 02:56:12] Bail report saved successfully
+[2026-01-12 02:56:12] Redirecting to /doc/forms/bail_report
+[2026-01-12 02:59:03] Bail Report POST received
+[2026-01-12 02:59:03] POST data: Array
+(
+    [csrf_token] => 89969c44edcea1f801928f8f7b47ec768f3766e69113881e25194695f881fa31
+    [person_name] => Lowkii Armando
+    [check_datetime] => 2026-01-11T20:22
+    [photo_evidence] => https://media.discordapp.net/attachments/1458408141778587783/1459999688693649690/image.png?ex=6965522b&is=696400ab&hm=cd0dbe6ff9121edf94e08eb84e8cf8559037f4a5f757ec31c03ad31256b1bfac&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458408141778587783/1459999689155018803/image.png?ex=6965522b&is=696400ab&hm=27928c147031e79c2f645bee8aa0375b5fd14f2627fe3458e28900dadd776844&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was cooperative and the BEA officer didnt found any illegal items
+)
+
+[2026-01-12 02:59:03] Bail report saved successfully
+[2026-01-12 02:59:03] Redirecting to /doc/forms/bail_report
+[2026-01-12 03:02:31] Bail Report POST received
+[2026-01-12 03:02:31] POST data: Array
+(
+    [csrf_token] => 89969c44edcea1f801928f8f7b47ec768f3766e69113881e25194695f881fa31
+    [person_name] => Zanagi Maji
+    [check_datetime] => 2026-01-11T20:26
+    [photo_evidence] => https://media.discordapp.net/attachments/1458854482808147998/1460000300109795500/image.png?ex=696552bd&is=6964013d&hm=703ca1e93ff9513ea7588fb2a6942cb12f9faa729743fe9301ff8c7c712be223&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458854482808147998/1460000300646797598/image.png?ex=696552bd&is=6964013d&hm=5e7c94816add73b47c3fa87e43c871dc12517db0c563f19b42f917fcf74d5a92&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458854482808147998/1460000301426671678/image.png?ex=696552bd&is=6964013d&hm=17efbe90ca4413b953d018ee0fe1becf04d33c971335f87c2e8e6020e78fe1b3&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual didnt carry illegal items and the BEA officer installed the ankle monitor in front of his family residence
+)
+
+[2026-01-12 03:02:31] Bail report saved successfully
+[2026-01-12 03:02:31] Redirecting to /doc/forms/bail_report
+[2026-01-12 03:05:46] Bail Report POST received
+[2026-01-12 03:05:46] POST data: Array
+(
+    [csrf_token] => 89969c44edcea1f801928f8f7b47ec768f3766e69113881e25194695f881fa31
+    [person_name] => Lukman Casper
+    [check_datetime] => 2026-01-11T20:39
+    [photo_evidence] => https://media.discordapp.net/attachments/1458387475012780112/1460001309834088645/image.png?ex=696553ad&is=6964022d&hm=c5558e7b499c73af04d41113ec5ca6d073ae5a447bafea33ecd5e924a4dc268c&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458387475012780112/1460001310391926824/image.png?ex=696553ad&is=6964022d&hm=67819f68bde0698b0040f62a590e0f6faa03fed58887865c44a5930b9c5759f2&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was checked and installed ankle monitor by the BEA officer across the Red Garage parking lot
+)
+
+[2026-01-12 03:05:46] Bail report saved successfully
+[2026-01-12 03:05:46] Redirecting to /doc/forms/bail_report
+[2026-01-12 03:07:09] Bail Report POST received
+[2026-01-12 03:07:09] POST data: Array
+(
+    [csrf_token] => 89969c44edcea1f801928f8f7b47ec768f3766e69113881e25194695f881fa31
+    [person_name] => Peyleng Corleone
+    [check_datetime] => 2026-01-11T20:53
+    [photo_evidence] => https://media.discordapp.net/attachments/1446502021615194153/1459908089682858004/image.png?ex=6964fcdc&is=6963ab5c&hm=14ae64ea473989734282e4d89a9683b0ac166fd110f032755e72c143fdcc0563&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1446502021615194153/1459908090122993902/image.png?ex=6964fcdc&is=6963ab5c&hm=bcdba2391c4a50d533a06aa4648df6a1450c39856dce78ee8344c702a0dd20aa&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1446502021615194153/1459908090609668315/image.png?ex=6964fcdc&is=6963ab5c&hm=d87d1180bb358957f6c3da9ac41dc81091d8fa0a05fe5af35bf2417b853d948c&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual didnt carry any illegal items and the BEA officer installed the ankle monitor right in front of his family residence
+)
+
+[2026-01-12 03:07:09] Bail report saved successfully
+[2026-01-12 03:07:09] Redirecting to /doc/forms/bail_report
+[2026-01-12 03:12:19] Bail Report POST received
+[2026-01-12 03:12:19] POST data: Array
+(
+    [csrf_token] => 89969c44edcea1f801928f8f7b47ec768f3766e69113881e25194695f881fa31
+    [person_name] => Al Mclovin
+    [check_datetime] => 2026-01-11T21:21
+    [photo_evidence] => https://media.discordapp.net/attachments/1446502021615194153/1459915210067284050/image.png?ex=6965037d&is=6963b1fd&hm=6de8a9476f9b4d51913df0bfe9178d4657600ffe8cac04bebd3a7fd4013a101f&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1446502021615194153/1459915210700755038/image.png?ex=6965037e&is=6963b1fe&hm=554d7265029f99f826f7bf612c8c8375fbf0a32f8ef9b34a356d105d8eb30d29&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was very cooperative and didnt do anything harmful to the officers when he was getting checked and installed an ankle monitor around his left leg. The BEA officers conducting body and bag search right in front of his family residence
+)
+
+[2026-01-12 03:12:19] Bail report saved successfully
+[2026-01-12 03:12:19] Redirecting to /doc/forms/bail_report
+[2026-01-12 06:40:13] Bail Report POST received
+[2026-01-12 06:40:13] POST data: Array
+(
+    [csrf_token] => 825aec5121603c3fd87f305d815c3f503a40248488534fe43c848714d24fcb28
+    [person_name] => Beckham Franzeska
+    [check_datetime] => 2026-01-11T22:50
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/mbrzf2DqDcjg.png
+    [notes] => This individual had been through 1x24hrs then procced to be city prisoner on Municipal. as well as cooperative on Boiling broke then the ankle monitor already on his leg
+)
+
+[2026-01-12 06:40:13] Bail report saved successfully
+[2026-01-12 06:40:13] Redirecting to /doc/forms/bail_report
+[2026-01-12 09:56:33] Bail Report POST received
+[2026-01-12 09:56:33] POST data: Array
+(
+    [csrf_token] => 7710fef8317ff2e0d5c07009661d79579b2161e54c4fd8e41cafed4f031db421
+    [person_name] => Zanagi Karamelo
+    [check_datetime] => 2026-01-08T20:54
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/awn9NP8SwypB.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/bkGUptrYZHUf.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/Qut91D9znGQF.png
+
+    [notes] => This individual came to Bolingbroke Penitentiary and have his ankle monitor installed thus checked by Sergeant Xion Noix
+)
+
+[2026-01-12 09:56:33] Bail report saved successfully
+[2026-01-12 09:56:33] Redirecting to /doc/forms/bail_report
+[2026-01-12 10:01:52] Bail Report POST received
+[2026-01-12 10:01:52] POST data: Array
+(
+    [csrf_token] => 7710fef8317ff2e0d5c07009661d79579b2161e54c4fd8e41cafed4f031db421
+    [person_name] => Casey Aveiro
+    [check_datetime] => 2026-01-08T20:56
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/8hgb2EmWAzWW.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/1iDZfCtG02FL.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/GUfbEI2khA4W.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/19lRvSXXsh0S.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/Zx9FMoT7VyeY.png
+    [notes] => This individual came to Bolingbroke Penitentiary and have his ankle monitor installed by Sergeant Xion Noix
+)
+
+[2026-01-12 10:01:52] Bail report saved successfully
+[2026-01-12 10:01:52] Redirecting to /doc/forms/bail_report
+[2026-01-12 10:06:21] Bail Report POST received
+[2026-01-12 10:06:21] POST data: Array
+(
+    [csrf_token] => 7710fef8317ff2e0d5c07009661d79579b2161e54c4fd8e41cafed4f031db421
+    [person_name] => Zanagi Karamelo
+    [check_datetime] => 2026-01-11T12:45
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/9HwbUccmkoHR.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/iKBgVFoNYroy.png
+    [notes] => This individual was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-12 10:06:21] Bail report saved successfully
+[2026-01-12 10:06:21] Redirecting to /doc/forms/bail_report
+[2026-01-12 10:08:43] Bail Report POST received
+[2026-01-12 10:08:43] POST data: Array
+(
+    [csrf_token] => 7710fef8317ff2e0d5c07009661d79579b2161e54c4fd8e41cafed4f031db421
+    [person_name] => Santo Susanto
+    [check_datetime] => 2026-01-11T13:12
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/XX7mjVDr9KG4.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/0TMCwCxkrdGh.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/FPYVkam6Vaeq.png
+    [notes] => This individual was cooperative. A body check confirmed that he did not carry any illegal items. The ankle monitor was installed safely and without any problems.
+)
+
+[2026-01-12 10:08:43] Bail report saved successfully
+[2026-01-12 10:08:43] Redirecting to /doc/forms/bail_report
+[2026-01-12 10:11:21] Bail Report POST received
+[2026-01-12 10:11:21] POST data: Array
+(
+    [csrf_token] => 7710fef8317ff2e0d5c07009661d79579b2161e54c4fd8e41cafed4f031db421
+    [person_name] => Geofrey Appleyard
+    [check_datetime] => 2026-01-11T20:38
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/dk80lc10HVfY.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/des3Aw1dIvsw.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/qpjv38ShVOyI.png
+    [notes] => This individual came to Bolingbroke Penitentiary and have his ankle monitor installed by Sergeant Xion Noix
+)
+
+[2026-01-12 10:11:21] Bail report saved successfully
+[2026-01-12 10:11:21] Redirecting to /doc/forms/bail_report
+[2026-01-12 23:53:25] Bail Report POST received
+[2026-01-12 23:53:25] POST data: Array
+(
+    [csrf_token] => ddda6ca843ca3d5563c11800a79ad944c1b1606a0102b80579cb493c6c271b1c
+    [person_name] => Ujang Palmer
+    [check_datetime] => 2026-01-12T23:41
+    [photo_evidence] => https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/Icz5gfPZKcyO.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/24mOqDecLZxb.png
+https://r2.fivemanage.com/g5ca8Lg0Gu8aQs0cJrPw6/z0EXtSizsNRP.png
+    [notes] => This individual had been came to officers while we staying on DOJ Office. As well as cooperative on DOJ, we fit the ankle monitor on his leg.
+)
+
+[2026-01-12 23:53:25] Bail report saved successfully
+[2026-01-12 23:53:25] Redirecting to /doc/forms/bail_report
+[2026-01-13 13:25:01] Bail Report POST received
+[2026-01-13 13:25:01] POST data: Array
+(
+    [csrf_token] => d1bc24475fb0544da31f29ef190c19b0bfb4dbd6de0f77495aeff6420e36ffcc
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-13T00:14
+    [photo_evidence] => https://media.discordapp.net/attachments/1455174206747574521/1460386984081227836/image-8.png?ex=6966badd&is=6965695d&hm=20351205bfc03cde060117126ac25867ea2dae3d52ab110a48233fd946258362&=&format=webp&quality=lossless&width=1423&height=800
+    [notes] => This individual was caught after the arrest warrant were issued by the DOJ. The BEA officers installed ankle monitor and this individual is now being city detainee 
+)
+
+[2026-01-13 13:25:01] Bail report saved successfully
+[2026-01-13 13:25:01] Redirecting to /doc/forms/bail_report
+[2026-01-13 13:37:00] Bail Report POST received
+[2026-01-13 13:37:00] POST data: Array
+(
+    [csrf_token] => d1bc24475fb0544da31f29ef190c19b0bfb4dbd6de0f77495aeff6420e36ffcc
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-13T23:59
+    [photo_evidence] => https://media.discordapp.net/attachments/1455174206747574521/1460386984081227836/image-8.png?ex=6966badd&is=6965695d&hm=20351205bfc03cde060117126ac25867ea2dae3d52ab110a48233fd946258362&=&format=webp&quality=lossless&width=1423&height=800
+    [notes] => This individual was caught after the arrest warrant were issued by the DOJ. The BEA officers installed ankle monitor and this individual is now being city detainee
+)
+
+[2026-01-13 13:37:00] Bail report saved successfully
+[2026-01-13 13:37:00] Redirecting to /doc/forms/bail_report
+[2026-01-13 13:37:27] Bail Report POST received
+[2026-01-13 13:37:27] POST data: Array
+(
+    [csrf_token] => d1bc24475fb0544da31f29ef190c19b0bfb4dbd6de0f77495aeff6420e36ffcc
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-13T00:14
+    [photo_evidence] => https://media.discordapp.net/attachments/1455174206747574521/1460386984081227836/image-8.png?ex=6966badd&is=6965695d&hm=20351205bfc03cde060117126ac25867ea2dae3d52ab110a48233fd946258362&=&format=webp&quality=lossless&width=1423&height=800
+    [notes] => This individual was caught after the arrest warrant were issued by the DOJ. The BEA officers installed ankle monitor and this individual is now being city detainee
+)
+
+[2026-01-13 13:37:27] Bail report saved successfully
+[2026-01-13 13:37:27] Redirecting to /doc/forms/bail_report
+[2026-01-13 16:42:28] Bail Report POST received
+[2026-01-13 16:42:28] POST data: Array
+(
+    [csrf_token] => 0926305d7ae4498f596bbed60e4d0b84d37a719031bf02b282522dfd620b11e9
+    [person_name] => George Anthony Teller
+    [check_datetime] => 2026-01-13T16:13
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1435827495524896891/1460562509433143328/image.png?ex=69675e56&is=69660cd6&hm=4df92a131dc2b32a8468617dc0d77c3af231d9377f1cd81f55c833aae0ede4f7&,https://media.discordapp.net/attachments/1435827495524896891/1460562510196375582/image.png?ex=69675e56&is=69660cd6&hm=cd862b318eb77152be6b5c88bb8857089efca9f79643315ccf0050be7a0526c3&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1435827495524896891/1460562510787776632/image.png?ex=69675e56&is=69660cd6&hm=e0b8e225a26d16ae915b191425f09013dd5af465bb29cbc3785c020078b0b184&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual is now under supervision by the BEA officers and has passed body and bag checking
+)
+
+[2026-01-13 16:42:28] Bail report saved successfully
+[2026-01-13 16:42:28] Redirecting to /doc/forms/bail_report
+[2026-01-13 16:45:06] Bail Report POST received
+[2026-01-13 16:45:06] POST data: Array
+(
+    [csrf_token] => 0926305d7ae4498f596bbed60e4d0b84d37a719031bf02b282522dfd620b11e9
+    [person_name] => Antasena Sakti
+    [check_datetime] => 2026-01-13T14:30
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1460317015955738910/1460536354286080163/image.png?ex=696745fa&is=6965f47a&hm=e0b34084ff5faaf84a3c7fcf8bba7c4c98c7bad3460c7a654a169eba36fa5b07&,https://media.discordapp.net/attachments/1460317015955738910/1460536354776682610/image.png?ex=696745fa&is=6965f47a&hm=598528baf261431cfbc6e2a975da6272292e59182bf67c4d8de5357266116bcd&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual has passed body and bag checking by the BEA officer
+)
+
+[2026-01-13 16:45:06] Bail report saved successfully
+[2026-01-13 16:45:06] Redirecting to /doc/forms/bail_report
+[2026-01-14 02:50:13] Bail Report POST received
+[2026-01-14 02:50:13] POST data: Array
+(
+    [csrf_token] => f7ad8c8e5d61041e713bbe64610e10709f5b5bc2c3c8d220841459781f2aecf3
+    [person_name] => George Anthony Teller
+    [check_datetime] => 2026-01-13T21:10
+    [photo_evidence] => https://media.discordapp.net/attachments/1435827495524896891/1460637130257858590/image.png?ex=6967a3d5&is=69665255&hm=63ceecce9bbb3e06dd2c769b9f282f21cab2a2a6e0298988f4c0834ab5adb853&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1435827495524896891/1460637130706653408/image.png?ex=6967a3d5&is=69665255&hm=5937ae85492adf6349ace5e962c3e5d3b24a6b284c779050046c2184de5a3724&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was very cooperative with the BEA officers and didnt bring any illegal items
+)
+
+[2026-01-14 02:50:13] Bail report saved successfully
+[2026-01-14 02:50:13] Redirecting to /doc/forms/bail_report
+[2026-01-14 02:52:37] Bail Report POST received
+[2026-01-14 02:52:37] POST data: Array
+(
+    [csrf_token] => f7ad8c8e5d61041e713bbe64610e10709f5b5bc2c3c8d220841459781f2aecf3
+    [person_name] => Ujang Palmer
+    [check_datetime] => 2026-01-13T19:42
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1459096075947212841/1460614887930859631/image.png?ex=69678f1e&is=69663d9e&hm=6457aab9d57f20cd196055ae4385a03b9b482e5d5432b73078f91f6335c7ca74&,https://cdn.discordapp.com/attachments/1459096075947212841/1460614888484507740/image.png?ex=69678f1e&is=69663d9e&hm=3d01df62b96b1222fa04a9d27f5e822bf238a17756ff2bd547b179c469bd01dc&
+    [notes] => This individual was always asking for his court schedule, therefore the BEA officer found that he's always super cooperative and passed the routine checking
+)
+
+[2026-01-14 02:52:37] Bail report saved successfully
+[2026-01-14 02:52:37] Redirecting to /doc/forms/bail_report
+[2026-01-14 16:52:35] Bail Report POST received
+[2026-01-14 16:52:35] POST data: Array
+(
+    [csrf_token] => 66041224e2ca185e9ae311a835383c6d9ef43f7efeb20496b82c92e325ea399d
+    [person_name] => Asep Teriyaki
+    [check_datetime] => 2026-01-14T14:23
+    [photo_evidence] => https://media.discordapp.net/attachments/1436289705409777714/1460897139231035568/image.png?ex=696895fc&is=6967447c&hm=1c8513fdf7587178a32e1c2554729846cd94c955c03408e6a1678d37dcc0731f&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1436289705409777714/1460897139763839050/image.png?ex=696895fc&is=6967447c&hm=91198809287b1fd292fe7b6433a702ee331e9c9b5df8f46a1298161507ef17dd&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was being checked by the BEA officers at 969 Garage
+)
+
+[2026-01-14 16:52:35] Bail report saved successfully
+[2026-01-14 16:52:35] Redirecting to /doc/forms/bail_report
+[2026-01-14 16:53:28] Bail Report POST received
+[2026-01-14 16:53:28] POST data: Array
+(
+    [csrf_token] => 66041224e2ca185e9ae311a835383c6d9ef43f7efeb20496b82c92e325ea399d
+    [person_name] => Barontew Cranley Kertanegara
+    [check_datetime] => 2026-01-14T14:52
+    [photo_evidence] => https://media.discordapp.net/attachments/1436289705409777714/1460904301403570237/image.png?ex=69689ca7&is=69674b27&hm=d120cc4acd7001045c96571517254a9f4e420fdca347e4e82d8012d9befda48f&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1436289705409777714/1460904302007554091/image.png?ex=69689ca7&is=69674b27&hm=031454263060808d296659cd4a9ad478f75f9e294f94ab615e339c8fa3732ccf&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was being cooperative with the BEA officers and passed the body and bag checking near the Carnaval area
+)
+
+[2026-01-14 16:53:28] Bail report saved successfully
+[2026-01-14 16:53:28] Redirecting to /doc/forms/bail_report
+[2026-01-15 01:26:14] Bail Report POST received
+[2026-01-15 01:26:14] POST data: Array
+(
+    [csrf_token] => e72b86312d168a0fec2fa09cac492b4a460da670f20da583233a65c1f9a4e3d1
+    [person_name] => Gio Granger
+    [check_datetime] => 2026-01-14T22:24
+    [photo_evidence] => https://media.discordapp.net/attachments/1435827495524896891/1461018100005601333/image.png?ex=696906a3&is=6967b523&hm=b431d7e6cfb9a0f064a01b858d864e52695568dfc149929ed41ce657d6949e07&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1435827495524896891/1461018107618267381/image.png?ex=696906a5&is=6967b525&hm=976f0317f4faf405e01844973aaa50b8d1b98e00c76d87d4b02fab475a433ccd&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1435827495524896891/1461018108608253983/image.png?ex=696906a5&is=6967b525&hm=8faa924c573d2d8c3d53d6d80c34b25825b639dd291e02cc0ca5de366c68a0f0&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual was very cooperative with the BEA officer and he passed the checking
+)
+
+[2026-01-15 01:26:14] Bail report saved successfully
+[2026-01-15 01:26:14] Redirecting to /doc/forms/bail_report
+[2026-01-15 01:27:12] Bail Report POST received
+[2026-01-15 01:27:12] POST data: Array
+(
+    [csrf_token] => e72b86312d168a0fec2fa09cac492b4a460da670f20da583233a65c1f9a4e3d1
+    [person_name] => Boaz Kilimanjaro
+    [check_datetime] => 2026-01-14T22:35
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1435827495524896891/1461020795777061037/image.png?ex=69690926&is=6967b7a6&hm=54ea26f25bf79b079a53359da72da0bb786ca6100b0b4f3e32386c07838c9c33&,https://cdn.discordapp.com/attachments/1435827495524896891/1461020796834283630/image.png?ex=69690926&is=6967b7a6&hm=c7ae133bdd2fe2af8db4dc870774b61945331f698dfae877e2310934a6bd453d&,https://cdn.discordapp.com/attachments/1435827495524896891/1461020797295530064/image.png?ex=69690926&is=6967b7a6&hm=5f88ad332e6a65eb51515818b602cc3db372cc281cf52eb51d6c83d2f9b8d6ca&
+    [notes] => This individual passed the body and bag checking and the BEA officer has installed an ankle monitor on him
+)
+
+[2026-01-15 01:27:12] Bail report saved successfully
+[2026-01-15 01:27:12] Redirecting to /doc/forms/bail_report
+[2026-01-15 01:28:40] Bail Report POST received
+[2026-01-15 01:28:40] POST data: Array
+(
+    [csrf_token] => e72b86312d168a0fec2fa09cac492b4a460da670f20da583233a65c1f9a4e3d1
+    [person_name] => George Anthony Teller
+    [check_datetime] => 2026-01-15T00:29
+    [photo_evidence] => https://cdn.discordapp.com/attachments/1435827495524896891/1461049558485176330/image.png?ex=696923ef&is=6967d26f&hm=ea91f1e09adf16d235849da8226c54cb5066abb9b57c3a5486e7664ce5af4fc6&,https://cdn.discordapp.com/attachments/1435827495524896891/1461049558976172309/image.png?ex=696923ef&is=6967d26f&hm=04e7e62548f16b298f6b15df8d7918b88cf5470be6047d0f3db5b8b2f0e88ee0&,https://cdn.discordapp.com/attachments/1435827495524896891/1461049559412117565/image.png?ex=696923ef&is=6967d26f&hm=8c6dc19dadc06f6cc7a7e7e4af953d4315430ba7df801386c16583de8a3a2bec&
+    [notes] => This individual came to Bolingbroke Penitentiary direectly to meet the BEA officer and he passed the body and bag checking
+)
+
+[2026-01-15 01:28:40] Bail report saved successfully
+[2026-01-15 01:28:40] Redirecting to /doc/forms/bail_report
+[2026-01-15 17:49:39] Bail Report POST received
+[2026-01-15 17:49:39] POST data: Array
+(
+    [csrf_token] => 8c0b4dad3853feaa16968bf9ceb416911073b12287753c5d391a440642b608a1
+    [person_name] => Bejo Lukang
+    [check_datetime] => 2026-01-15T17:04
+    [photo_evidence] => https://media.discordapp.net/attachments/1461299997969481808/1461301646947651624/image.png?ex=696a0eb6&is=6968bd36&hm=745a37ef82de0187b50f4e475ec041879306507024f3d1723988ffdeacdd918e&=&format=webp&quality=lossless&width=1423&height=800
+    [notes] => This individual has been installed an ankle monitor by the BEA officer before his release from Bolingbroke Penitentiary
+)
+
+[2026-01-15 17:49:39] Bail report saved successfully
+[2026-01-15 17:49:39] Redirecting to /doc/forms/bail_report
+[2026-01-15 17:50:50] Bail Report POST received
+[2026-01-15 17:50:50] POST data: Array
+(
+    [csrf_token] => 8c0b4dad3853feaa16968bf9ceb416911073b12287753c5d391a440642b608a1
+    [person_name] => Raid Drake
+    [check_datetime] => 2026-01-15T17:18
+    [photo_evidence] => https://media.discordapp.net/attachments/1458771024224190605/1461303610674511984/image.png?ex=696a108a&is=6968bf0a&hm=5434ca3d9cd42a831746414c0aabe6be94caf6e4dd929d45bced2f6116621b01&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1458771024224190605/1461303611060650004/image.png?ex=696a108a&is=6968bf0a&hm=955073952d55c178f106befc19a73223cec1d60b9c45de8e32830181d71bf849&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This indvidual has passed the body and bag daily checking by the BEA officers at Roxwood Hospital
+)
+
+[2026-01-15 17:50:50] Bail report saved successfully
+[2026-01-15 17:50:50] Redirecting to /doc/forms/bail_report
+[2026-01-15 17:51:38] Bail Report POST received
+[2026-01-15 17:51:38] POST data: Array
+(
+    [csrf_token] => 8c0b4dad3853feaa16968bf9ceb416911073b12287753c5d391a440642b608a1
+    [person_name] => Simon Zervanos
+    [check_datetime] => 2026-01-15T17:27
+    [photo_evidence] => https://media.discordapp.net/attachments/1459474701721276619/1461305669918523581/image.png?ex=696a1275&is=6968c0f5&hm=283953a5a146021dd7c155e3641a4ec3c0fe313410c561e37bfc6d62a473dce2&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1459474701721276619/1461305670526566595/image.png?ex=696a1275&is=6968c0f5&hm=21750c8ea8098fea600201058acf2c0a7985bbedd1bb3a69556bc68039ef0704&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual has passed the daily body and bag checking at Carnaval Area by the BEA officers
+)
+
+[2026-01-15 17:51:38] Bail report saved successfully
+[2026-01-15 17:51:38] Redirecting to /doc/forms/bail_report
+[2026-01-15 22:23:21] Bail Report POST received
+[2026-01-15 22:23:21] POST data: Array
+(
+    [csrf_token] => 6d5044f71eb5dd73366c44527f13b5b5f88faf3fb798b8891b41b8f6037ecc27
+    [person_name] => Kotosus C. Valemont
+    [check_datetime] => 2026-01-15T21:34
+    [photo_evidence] => https://media.discordapp.net/attachments/1461379042363310161/1461379411969572898/image.png?ex=696a5722&is=696905a2&hm=285d6ad64fa6fb6095eca67c440b5adb57487910077235bb6ff234ccfdf5b16a&=&format=webp&quality=lossless&width=1421&height=800,https://media.discordapp.net/attachments/1461379042363310161/1461379412724416788/image.png?ex=696a5723&is=696905a3&hm=c501fb8473db97a34906ddb610bccb8e9459c1e3ac31a3cb12677a8ce6e55bc0&=&format=webp&quality=lossless&width=1421&height=800
+    [notes] => This individual finally got ankled by the BEA officers after refusing the process for 2 days. He was clean and passed the check by the BEA officers
+)
+
+[2026-01-15 22:23:21] Bail report saved successfully
+[2026-01-15 22:23:21] Redirecting to /doc/forms/bail_report

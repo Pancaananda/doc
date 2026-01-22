@@ -1,0 +1,73 @@
+# .htaccess for Subfolder Installation
+# For sites at: https://imeinstitutions.my.id/doc/
+
+# Deny access to sensitive files
+<Files ".env">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files "*.md">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files ".gitignore">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Enable rewrite engine
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # FOR SUBFOLDER INSTALLATION - Use /doc/ as base
+    RewriteBase /doc/
+    
+    # ===== CLEAN URL RULES =====
+    
+    # Remove .php extension from any file
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}\.php -f
+    RewriteRule ^([^/]+)$ $1.php [L]
+    
+    # Clean URLs without modules/ prefix
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(login|register|dashboard|forum|admin|post|thread|ia|hr|ctd|view-logs|news_manager)$ modules/$1.php [L,QSA]
+    
+    # Redirect old URLs to clean URLs (301 permanent redirect)
+    RewriteCond %{THE_REQUEST} /doc/modules/([^.]+)\.php [NC]
+    RewriteRule ^ /doc/%1 [R=301,L]
+    
+    RewriteCond %{THE_REQUEST} /doc/([^.]+)\.php [NC]
+    RewriteRule ^ /doc/%1 [R=301,L]
+    
+    # Forms folder clean URLs
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^forms/(escorting_report|bolingbroke_activity|parole_form|bail_report|court_security)$ forms/$1.php [L,QSA]
+    
+    # Recruitment folder clean URLs
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^recruitment$ recruitment/index.php [L,QSA]
+    RewriteRule ^recruitment/index$ recruitment/index.php [L,QSA]
+    RewriteRule ^recruitment/results$ recruitment/results.php [L,QSA]
+    RewriteRule ^recruitment/debug$ recruitment/debug.php [L,QSA]
+    
+    # Redirect forms with .php to clean URL
+    RewriteCond %{THE_REQUEST} /doc/forms/([^.]+)\.php [NC]
+    RewriteRule ^ /doc/forms/%1 [R=301,L]
+    
+    # Force HTTPS (uncomment in production with SSL)
+    # RewriteCond %{HTTPS} off
+    # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Disable directory browsing
+Options -Indexes
+
+# Set default error documents
+ErrorDocument 404 /doc/404.html
+ErrorDocument 500 /doc/500.html

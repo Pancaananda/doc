@@ -1,0 +1,24 @@
+
+RewriteOptions inherit
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Izinkan akses .well-known (SSL)
+
+    # Jangan sentuh folder sistem
+
+    # === REDIRECT ROOT KE institutions_selector ===
+    RewriteCond %{REQUEST_URI} !^/\.well-known/
+    RewriteCond %{REQUEST_URI} !^/(doc|doj)/
+    RewriteRule ^$ institutions_selector [R=301,L]
+    RewriteRule ^index\.php$ institutions_selector [R=301,L]
+
+    # === REDIRECT .php KE CLEAN URL ===
+    RewriteCond %{THE_REQUEST} \s/([^.]+)\.php [NC]
+    RewriteRule ^ %1 [R=301,L]
+
+    # === INTERNAL REWRITE CLEAN URL KE .php ===
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.php -f
+    RewriteRule ^([^/]+)/?$ $1.php [L]
+</IfModule>

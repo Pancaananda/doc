@@ -1,0 +1,3 @@
+# Protect logs folder from direct access
+Order deny,allow
+Deny from all
